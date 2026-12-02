@@ -2218,6 +2218,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
  #tools .tool-convert-icon svg { width:50px; height:50px; }
 }
 </style>
+<style id="four-news-categories">
+@media(max-width:700px) {
+ #news .ux-news-tabs { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ #news .ux-news-tabs button { min-height:48px; }
+}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skip">跳至主要內容</a>
@@ -2520,11 +2526,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
           <h2 id="contact-title" data-i18n="contactTitle">聯絡我</h2>
           <p class="contact-copy" data-i18n="contactCopy">Email 與 Instagram</p>
           <div class="contact-details">
-            <a class="contact-chip" href="mailto:bella.goose2009@gmail.com" aria-label="Email：bella.goose2009@gmail.com">
+            <a class="contact-chip" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bella.goose2009%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail：bella.goose2009@gmail.com">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>
               </svg>
-              <span data-i18n="emailAction">寄信給我</span>
+              <span data-i18n="emailAction">用 Gmail 寄信</span>
             </a>
             <button class="contact-chip" id="ux-copy-email" type="button" data-email="bella.goose2009@gmail.com"><span data-i18n="copyEmail">複製信箱</span></button>
             <a class="contact-chip" href="https://www.instagram.com/tai_color_life828/" target="_blank" rel="noopener noreferrer">
@@ -2621,7 +2627,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "將色彩與編織帶入教學，累積長者與社區藝術實踐經驗。",
     "researchMore": "了解更多",
     "copyEmail": "複製信箱",
-    "emailAction": "寄信給我"
+    "emailAction": "用 Gmail 寄信"
   },
   "en": {
     "name": "Chia-I Liao",
@@ -2689,7 +2695,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "Bringing color and weaving into teaching and community art with older adults.",
     "researchMore": "Read more",
     "copyEmail": "Copy email",
-    "emailAction": "Send an email"
+    "emailAction": "Send with Gmail"
   },
   "fr": {
     "name": "Chia-I Liao",
@@ -2757,7 +2763,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "Intégrer couleur et tissage à l’enseignement et aux pratiques artistiques avec les aînés.",
     "researchMore": "En savoir plus",
     "copyEmail": "Copier l’e-mail",
-    "emailAction": "Envoyer un e-mail"
+    "emailAction": "Écrire avec Gmail"
   },
   "it": {
     "name": "Chia-I Liao",
@@ -2825,7 +2831,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "Portare colore e tessitura nella didattica e nell’arte comunitaria con gli anziani.",
     "researchMore": "Scopri di più",
     "copyEmail": "Copia e-mail",
-    "emailAction": "Invia un’e-mail"
+    "emailAction": "Scrivi con Gmail"
   },
   "de": {
     "name": "Chia-I Liao",
@@ -2893,7 +2899,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "Farbe und Weben in Lehre und gemeinschaftliche Kunstprojekte mit älteren Menschen einbringen.",
     "researchMore": "Mehr erfahren",
     "copyEmail": "E-Mail kopieren",
-    "emailAction": "E-Mail senden"
+    "emailAction": "Mit Gmail schreiben"
   },
   "ja": {
     "name": "Chia-I Liao",
@@ -2961,7 +2967,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "色彩と編み・織りを教育に取り入れ、高齢者や地域での芸術実践に携わっています。",
     "researchMore": "詳しく見る",
     "copyEmail": "メールをコピー",
-    "emailAction": "メールを送る"
+    "emailAction": "Gmail で送信"
   },
   "ko": {
     "name": "Chia-I Liao",
@@ -3029,7 +3035,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
     "researchDesc3": "색채와 직조를 교육에 접목하고 노년층 및 지역사회 예술 활동을 실천합니다.",
     "researchMore": "자세히 보기",
     "copyEmail": "이메일 복사",
-    "emailAction": "이메일 보내기"
+    "emailAction": "Gmail로 보내기"
   }
 };
     let homeLanguage = 'zh-Hant';
@@ -3213,17 +3219,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
         ja: { kicker:'ニュース', title:'最新ニュース', loading:'ニュースを読み込み中…', empty:'Google アラートのニュースはまだありません。自動で更新されます。', error:'ニュースを読み込めません。初回は Update Google Alerts news ワークフローを実行してください。', retry:'再読み込み', updated:'更新：', source:'ニュース配信元' },
         ko: { kicker:'소식', title:'최신 소식', loading:'최신 소식을 불러오는 중…', empty:'아직 Google 알리미에 뉴스가 없습니다. 자동으로 업데이트됩니다.', error:'소식을 불러올 수 없습니다. 처음 설정할 때 Update Google Alerts news 워크플로를 실행해 주세요.', retry:'다시 불러오기', updated:'업데이트: ', source:'뉴스 출처' }
       };
-      const groups = [{ key:'color-psychology' }, { key:'ai-effects' }, { key:'color' }];
+      const groups = [{ key:'color-psychology' }, { key:'ai-effects' }, { key:'color' }, { key:'color-psychology-en' }];
       const groupWords = {
-        'zh-Hant': { names:['色彩心理','AI效應','color'], more:'查看更多（{n} 則）', less:'收合消息', count:'共 {n} 則', empty:'目前沒有這類快訊。' },
-        en: { names:['Color psychology','AI effects','color'], more:'Show more ({n})', less:'Show less', count:'{n} articles', empty:'No alerts in this category yet.' },
-        fr: { names:['Psychologie des couleurs','Effets de l’IA','color'], more:'Voir plus ({n})', less:'Réduire', count:'{n} articles', empty:'Aucune alerte dans cette catégorie.' },
-        it: { names:['Psicologia del colore','Effetti dell’IA','color'], more:'Mostra altre ({n})', less:'Mostra meno', count:'{n} notizie', empty:'Nessun avviso in questa categoria.' },
-        de: { names:['Farbpsychologie','KI-Effekte','color'], more:'Mehr anzeigen ({n})', less:'Weniger anzeigen', count:'{n} Artikel', empty:'Noch keine Meldungen in dieser Kategorie.' },
-        ja: { names:['色彩心理','AI の影響','color'], more:'もっと見る（{n}件）', less:'折りたたむ', count:'全{n}件', empty:'このカテゴリのニュースはまだありません。' },
-        ko: { names:['색채 심리','AI의 영향','color'], more:'더 보기 ({n}개)', less:'접기', count:'총 {n}개', empty:'아직 이 분류의 소식이 없습니다.' }
+        'zh-Hant': { names:['色彩心理','AI效應','color','color psychology'], more:'查看更多（{n} 則）', less:'收合消息', count:'共 {n} 則', empty:'目前沒有這類快訊。' },
+        en: { names:['Color psychology','AI effects','color','color psychology'], more:'Show more ({n})', less:'Show less', count:'{n} articles', empty:'No alerts in this category yet.' },
+        fr: { names:['Psychologie des couleurs','Effets de l’IA','color','color psychology'], more:'Voir plus ({n})', less:'Réduire', count:'{n} articles', empty:'Aucune alerte dans cette catégorie.' },
+        it: { names:['Psicologia del colore','Effetti dell’IA','color','color psychology'], more:'Mostra altre ({n})', less:'Mostra meno', count:'{n} notizie', empty:'Nessun avviso in questa categoria.' },
+        de: { names:['Farbpsychologie','KI-Effekte','color','color psychology'], more:'Mehr anzeigen ({n})', less:'Weniger anzeigen', count:'{n} Artikel', empty:'Noch keine Meldungen in dieser Kategorie.' },
+        ja: { names:['色彩心理','AI の影響','color','color psychology'], more:'もっと見る（{n}件）', less:'折りたたむ', count:'全{n}件', empty:'このカテゴリのニュースはまだありません。' },
+        ko: { names:['색채 심리','AI의 영향','color','color psychology'], more:'더 보기 ({n}개)', less:'접기', count:'총 {n}개', empty:'아직 이 분류의 소식이 없습니다.' }
       };
-      const feedCategories = {'9096331103681265855':'color-psychology','16445985547973540376':'ai-effects','762068992082586163':'color'};
+      const feedCategories = {'9096331103681265855':'color-psychology','16445985547973540376':'ai-effects','762068992082586163':'color','16705422977282909136':'color-psychology-en'};
       const extraWords = {
         'zh-Hant':['消息更新中，先顯示最近保存的內容。','目前無法讀取消息，請稍後再試。','最新消息分類','新聞為 Google 快訊彙整，點擊標題前往原文。','已複製信箱','無法複製，請使用下方信箱連結。'],
         en:['Showing saved news while updates are unavailable.','News is unavailable. Please try again later.','News categories','Collected from Google Alerts. Select a headline to read the original article.','Email copied','Could not copy. Please use the email link.'],
@@ -3242,7 +3248,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid v
       const localText=()=>extraWords[language()];
       function safeUrl(value){try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'';}catch{return '';}}
       function categories(item){
-        const aliases={'色彩心理':'color-psychology','AI效應':'ai-effects','AI 效應':'ai-effects','AI學習':'ai-effects'};
+        const aliases={'色彩心理':'color-psychology','AI效應':'ai-effects','AI 效應':'ai-effects','AI學習':'ai-effects','color psychology':'color-psychology-en'};
         const key=aliases[item.category]||item.category;
         if(groups.some(g=>g.key===key))return [key];
         return [...new Set((Array.isArray(item.feed_urls)?item.feed_urls:[item.feed_url]).map(value=>{
