@@ -1,269 +1,441 @@
 {
-  "updated_at": "2026-11-17T06:22:49Z",
-  "items": [
+  "updated_at": "2026-12-02T19:56:59.907021+00:00",
+  "categories": [
     {
-      "title": "中國醫大莫書涵同學開發中醫AI機器人獲LINE創新創業佳作 - 中央社",
-      "url": "https://www.cna.com.tw/postwrite/chi/450219",
-      "source": "cna.com.tw",
-      "published_at": "2026-11-17T05:39:15Z",
-      "summary": "從全英語課程學習需求出發，結合教材知識庫與AI，提供國考練習及專業英語訓練.",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
+      "id": "color-psychology",
+      "name": "色彩心理"
     },
     {
-      "title": "外媒揭密中國砸錢AI教育大實驗「認知外包」與「設備成癮」恐成壕溝 - Newtalk新聞",
-      "url": "https://newtalk.tw/news/view/2026-11-16/1071431",
-      "source": "newtalk.tw",
-      "published_at": "2026-11-17T05:37:32Z",
-      "summary": "... AI、機器人與程式設計的數位創新課程，並開發結合國產大模型特色的課堂AI系統，成為全國近2億中小學生AI輔助學習實驗的尖端樣本。 報導以一名13歲學生彭高迪 ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
+      "id": "ai-effects",
+      "name": "AI效應"
     },
     {
-      "title": "台韓交流AI教育教部借鏡韓國以單一帳號串接學習工具 - 自由時報",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5643411",
-      "source": "news.ltn.com.tw",
-      "published_at": "2026-11-17T05:09:21Z",
-      "summary": "用一個帳號就能登入多種數位學習工具，還可逐步整合學生的學習紀錄。教育部近日赴韓國首爾及大邱考察人工智慧（AI）教育。教育部資訊及科技教育司科長林靜怡 ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
+      "id": "color",
+      "name": "color"
     },
     {
-      "title": "最新消息| 國泰綜合證券Cathay Securities Corporation",
-      "url": "https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx?NewsDate=20261117&CSeqNO=E9883624",
-      "source": "cathaysec.com.tw",
-      "published_at": "2026-11-17T04:37:23Z",
-      "summary": "代理型AI需要大量CPU資源，以支援多個AI代理同時運作、工具執行、沙箱程式碼執行、強化學習（Reinforcement Learning, RL）評估及資料處理。為滿足這些需求，AI ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
-    },
-    {
-      "title": "臺師大與中研院邀跨域專家共探AI時代教育創新與人才競爭力| 中央社訊息平台",
-      "url": "https://www.cna.com.tw/postwrite/chi/450245",
-      "source": "cna.com.tw",
-      "published_at": "2026-11-17T04:27:44Z",
-      "summary": "幾行指令，就能生成圖像、整理資料，甚至協助完成複雜任務。人工智慧（AI）快速改變知識取得與學習模式，也讓教育現場面臨如何培養學生獨立思考、創新及解決 ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
-    },
-    {
-      "title": "教育部赴韓考察AI教育經驗逐步串接數位學習平台 - 聯合新聞網",
-      "url": "https://udn.com/news/story/6885/9883599?from=udn-ch1_breaknews-1-cate12-news",
-      "source": "udn.com",
-      "published_at": "2026-11-17T04:15:32Z",
-      "summary": "教育部近日組團前往韓國考察中小學AI教育，將借鏡韓國經驗，逐步串接既有數位學習平台及學習資料，並取經韓國在AI工具選用上...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
-    },
-    {
-      "title": "教育部赴韓考察AI教育借鏡數位學習平台、發展新一代學習系統",
-      "url": "https://udn.com/news/story/6885/9883679",
-      "source": "udn.com",
-      "published_at": "2026-11-17T04:14:26Z",
-      "summary": "教育部推動「AI人才方舟計畫」，為掌握國際AI教育與數位學習趨勢，於11月1日至6日赴韓國首爾及大邱，考察中小學AI教育及數位學習。考察團由教育部資訊及科技 ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
-    },
-    {
-      "title": "深化臺韓AI教育與數位學習交流教育部分享臺灣推動成果並借鏡韓國實務經驗",
-      "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=C11B7907E97AA5F9",
-      "source": "edu.tw",
-      "published_at": "2026-11-17T03:23:27Z",
-      "summary": "教育部推動「AI人才方舟計畫」，為掌握國際AI教育與數位學習發展趨勢，於115年11月1日至6日赴韓國進行中小學AI教育暨數位學習考察。考察團由教育部資訊及 ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
-    },
-    {
-      "title": "大行評級｜高盛：AI學習應用爆發，維持新東方及好未來“買入”評級 - TradingView",
-      "url": "https://tw.tradingview.com/news/gelonghui:9998e3c99acdf:0/",
-      "source": "tw.tradingview.com",
-      "published_at": "2026-11-17T03:06:02Z",
-      "summary": "格隆匯11月17日｜高盛發表研報指，根據教育行業10月份數據，八大主要學習設備品牌於主要電商平台合計GMV同比跌28%，對比9月為同比跌32%。",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
-    },
-    {
-      "title": "大行評級｜高盛：AI學習應用爆發，維持新東方及好未來“買入”評級 - TradingView",
-      "url": "https://tw.tradingview.com/news/gelonghui:7b5ed66daacdf:0/",
-      "source": "tw.tradingview.com",
-      "published_at": "2026-11-17T03:03:11Z",
-      "summary": "高盛發表研報指，根據教育行業10月份數據，八大主要學習設備品牌於主要電商平台合計GMV同比跌28%，對比9月為同比跌32%。其中好未來於主要電商平台售出約9.2 ...",
-      "feed_urls": [
-        "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376"
-      ]
+      "id": "color-psychology-en",
+      "name": "color psychology"
     }
   ],
   "feeds": [
     {
       "url": "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376",
-      "status": "ok",
-      "count": 10
+      "title": "Google 快訊 - AI學習",
+      "category": "ai-effects"
     },
     {
       "url": "https://www.google.com.tw/alerts/feeds/10594208169593525725/9096331103681265855",
-      "status": "ok",
-      "count": 0
+      "title": "Google 快訊 - 色彩心理",
+      "category": "color-psychology"
     },
     {
       "url": "https://www.google.com.tw/alerts/feeds/10594208169593525725/762068992082586163",
-      "status": "ok",
-      "count": 10
+      "title": "Google 快訊 - color",
+      "category": "color"
+    },
+    {
+      "url": "https://www.google.com/alerts/feeds/10594208169593525725/16705422977282909136",
+      "title": "Google Alert - color psychology",
+      "category": "color-psychology-en"
     }
   ],
-  "feed_cache": {
-    "https://www.google.com.tw/alerts/feeds/10594208169593525725/16445985547973540376": [
-      {
-        "title": "中國醫大莫書涵同學開發中醫AI機器人獲LINE創新創業佳作 - 中央社",
-        "url": "https://www.cna.com.tw/postwrite/chi/450219",
-        "source": "cna.com.tw",
-        "published_at": "2026-11-17T05:39:15Z",
-        "summary": "從全英語課程學習需求出發，結合教材知識庫與AI，提供國考練習及專業英語訓練."
-      },
-      {
-        "title": "外媒揭密中國砸錢AI教育大實驗「認知外包」與「設備成癮」恐成壕溝 - Newtalk新聞",
-        "url": "https://newtalk.tw/news/view/2026-11-16/1071431",
-        "source": "newtalk.tw",
-        "published_at": "2026-11-17T05:37:32Z",
-        "summary": "... AI、機器人與程式設計的數位創新課程，並開發結合國產大模型特色的課堂AI系統，成為全國近2億中小學生AI輔助學習實驗的尖端樣本。 報導以一名13歲學生彭高迪 ..."
-      },
-      {
-        "title": "台韓交流AI教育教部借鏡韓國以單一帳號串接學習工具 - 自由時報",
-        "url": "https://news.ltn.com.tw/news/life/breakingnews/5643411",
-        "source": "news.ltn.com.tw",
-        "published_at": "2026-11-17T05:09:21Z",
-        "summary": "用一個帳號就能登入多種數位學習工具，還可逐步整合學生的學習紀錄。教育部近日赴韓國首爾及大邱考察人工智慧（AI）教育。教育部資訊及科技教育司科長林靜怡 ..."
-      },
-      {
-        "title": "最新消息| 國泰綜合證券Cathay Securities Corporation",
-        "url": "https://www.cathaysec.com.tw/cathaysec/News/nContent.aspx?NewsDate=20261117&CSeqNO=E9883624",
-        "source": "cathaysec.com.tw",
-        "published_at": "2026-11-17T04:37:23Z",
-        "summary": "代理型AI需要大量CPU資源，以支援多個AI代理同時運作、工具執行、沙箱程式碼執行、強化學習（Reinforcement Learning, RL）評估及資料處理。為滿足這些需求，AI ..."
-      },
-      {
-        "title": "臺師大與中研院邀跨域專家共探AI時代教育創新與人才競爭力| 中央社訊息平台",
-        "url": "https://www.cna.com.tw/postwrite/chi/450245",
-        "source": "cna.com.tw",
-        "published_at": "2026-11-17T04:27:44Z",
-        "summary": "幾行指令，就能生成圖像、整理資料，甚至協助完成複雜任務。人工智慧（AI）快速改變知識取得與學習模式，也讓教育現場面臨如何培養學生獨立思考、創新及解決 ..."
-      },
-      {
-        "title": "教育部赴韓考察AI教育經驗逐步串接數位學習平台 - 聯合新聞網",
-        "url": "https://udn.com/news/story/6885/9883599?from=udn-ch1_breaknews-1-cate12-news",
-        "source": "udn.com",
-        "published_at": "2026-11-17T04:15:32Z",
-        "summary": "教育部近日組團前往韓國考察中小學AI教育，將借鏡韓國經驗，逐步串接既有數位學習平台及學習資料，並取經韓國在AI工具選用上..."
-      },
-      {
-        "title": "教育部赴韓考察AI教育借鏡數位學習平台、發展新一代學習系統",
-        "url": "https://udn.com/news/story/6885/9883679",
-        "source": "udn.com",
-        "published_at": "2026-11-17T04:14:26Z",
-        "summary": "教育部推動「AI人才方舟計畫」，為掌握國際AI教育與數位學習趨勢，於11月1日至6日赴韓國首爾及大邱，考察中小學AI教育及數位學習。考察團由教育部資訊及科技 ..."
-      },
-      {
-        "title": "深化臺韓AI教育與數位學習交流教育部分享臺灣推動成果並借鏡韓國實務經驗",
-        "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=C11B7907E97AA5F9",
-        "source": "edu.tw",
-        "published_at": "2026-11-17T03:23:27Z",
-        "summary": "教育部推動「AI人才方舟計畫」，為掌握國際AI教育與數位學習發展趨勢，於115年11月1日至6日赴韓國進行中小學AI教育暨數位學習考察。考察團由教育部資訊及 ..."
-      },
-      {
-        "title": "大行評級｜高盛：AI學習應用爆發，維持新東方及好未來“買入”評級 - TradingView",
-        "url": "https://tw.tradingview.com/news/gelonghui:9998e3c99acdf:0/",
-        "source": "tw.tradingview.com",
-        "published_at": "2026-11-17T03:06:02Z",
-        "summary": "格隆匯11月17日｜高盛發表研報指，根據教育行業10月份數據，八大主要學習設備品牌於主要電商平台合計GMV同比跌28%，對比9月為同比跌32%。"
-      },
-      {
-        "title": "大行評級｜高盛：AI學習應用爆發，維持新東方及好未來“買入”評級 - TradingView",
-        "url": "https://tw.tradingview.com/news/gelonghui:7b5ed66daacdf:0/",
-        "source": "tw.tradingview.com",
-        "published_at": "2026-11-17T03:03:11Z",
-        "summary": "高盛發表研報指，根據教育行業10月份數據，八大主要學習設備品牌於主要電商平台合計GMV同比跌28%，對比9月為同比跌32%。其中好未來於主要電商平台售出約9.2 ..."
-      }
-    ],
-    "https://www.google.com.tw/alerts/feeds/10594208169593525725/9096331103681265855": [],
-    "https://www.google.com.tw/alerts/feeds/10594208169593525725/762068992082586163": [
-      {
-        "title": "Fiabila explores new frontiers in nail color, care, and packaging - Premium Beauty News",
-        "url": "https://www.premiumbeautynews.com/en/fiabila-explores-new-frontiers-in,28551",
-        "source": "premiumbeautynews.com",
-        "published_at": "2026-11-17T00:22:30Z",
-        "summary": "With new collections of colors and special effects, a technology platform dedicated to nail care, and several innovations in nail polish removers and ..."
-      },
-      {
-        "title": "A new quilt captures Indy's queer community of color - Mirror Indy",
-        "url": "https://mirrorindy.org/irvington-lgbtq-festival-voices-quinn-tailor/",
-        "source": "mirrorindy.org",
-        "published_at": "2026-11-16T21:24:49Z",
-        "summary": "Artist Quinn Tailor partnered with Indiana Pride of Color to turn 500 survey responses into a new quilt debuting Nov. 21 at the Festival of ..."
-      },
-      {
-        "title": "Do Not Use These 5 Paint Colors in Your Home—Designers Say Homeowners Always Regret Them",
-        "url": "https://www.thespruce.com/paint-colors-people-regret-most-12207670",
-        "source": "thespruce.com",
-        "published_at": "2026-11-16T21:16:07Z",
-        "summary": "Paint color affects how a space makes you feel. · Bright red, rusty orange, and black can be too intense, heavy, and hard to maintain. · Sunshine yellow ..."
-      },
-      {
-        "title": "Cobalt Is Winter's Coolest Shade: Here's How to Wear It - ELLE",
-        "url": "https://www.elle.com/fashion/shopping/a74402086/how-to-style-cobalt-blue-outfits-fall-winter/",
-        "source": "elle.com",
-        "published_at": "2026-11-16T21:10:05Z",
-        "summary": "Dressed down with denim or up with a leather skirt, here's how to wear the color of the season."
-      },
-      {
-        "title": "See What's Inside Shop TODAY's Holiday Countdown Calendar",
-        "url": "https://www.today.com/video/shop-today-s-holiday-countdown-box-color-wow-essie-more-273576517503",
-        "source": "today.com",
-        "published_at": "2026-11-16T20:09:51Z",
-        "summary": "... Countdown Calendar, including a SammiBee paperclip necklace, a Color Wow texture spray, Each and Every body mist, and more — all for 68% off!"
-      },
-      {
-        "title": "Hisense U8 RGB Mini LED Review: Over 2,000 Nits and a Color Letdown - YouTube",
-        "url": "https://www.youtube.com/watch?v=vaPBYUR2vTs",
-        "source": "youtube.com",
-        "published_at": "2026-11-16T19:48:52Z",
-        "summary": "... color measurements of 95.1% of BT.2020. We also explain why, in real-world viewing, Samsung's conventional mini LED QN80H sometimes produced ..."
-      },
-      {
-        "title": "Why do leaves change color each fall? Harvard researcher Cane Kade explains the annual ...",
-        "url": "https://www.instagram.com/reel/Df0HporCv-y/",
-        "source": "instagram.com",
-        "published_at": "2026-11-16T19:47:14Z",
-        "summary": "There are other pigments in the leaf too, but the abundance of chlorophyll largely hides their colors. As days become shorter and temperatures cool, ..."
-      },
-      {
-        "title": "4 Useful Blu-Ray Player Settings You Should Change For Better Picture Quality - BGR",
-        "url": "https://www.bgr.com/2312167/useful-blu-ray-player-settings-better-picture-quality/",
-        "source": "bgr.com",
-        "published_at": "2026-11-16T19:43:32Z",
-        "summary": "Blu-ray settings you should check to get the best picture quality includes checking each HDR box, turning on deep color, and keeping up with ..."
-      },
-      {
-        "title": "Dora Romano: From Portraits to Color, Light, and Matter | Artsy",
-        "url": "https://www.artsy.net/viewing-room/koine-arte-dora-romano-from-portraits-to-color-light-and-matter-bfe864d8-4531-4388-8102-2558efc15a26/works",
-        "source": "artsy.net",
-        "published_at": "2026-11-16T19:02:45Z",
-        "summary": "Across figuration and abstraction, Romano uses color and light to move from the visible world toward sensation, memory, and the changing rhythms ..."
-      },
-      {
-        "title": "Making beautiful porcelain cups that are “the color of sky a... - Kottke.org",
-        "url": "https://kottke.org/26/11/0050005-making-beautiful-porcelai",
-        "source": "kottke.org",
-        "published_at": "2026-11-16T19:02:13Z",
-        "summary": "Making beautiful porcelain cups that are “the color of sky after rain, where clouds break apart”, using traditional Chinese methods."
-      }
-    ]
-  }
+  "items": [
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone's color of the year is an antidote to American anxiety - The Washington Post",
+      "url": "https://www.washingtonpost.com/style/2026/12/02/pantones-color-year-aqua-splash-is-an-antidote-american-anxiety/",
+      "source": "www.washingtonpost.com",
+      "published_at": "2026-12-02T19:02:44+00:00",
+      "summary": "Amid national angst, the color company Pantone predicts a 2027 that revives and rejuvenates. Enter Aqua Splash."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone Color of the Year 2027: Blue Gemstones Set to Make a Splash | National Jeweler",
+      "url": "https://nationaljeweler.com/articles/15549-pantone-color-of-the-year-2027-blue-gemstones-set-to-make-a-splash",
+      "source": "nationaljeweler.com",
+      "published_at": "2026-12-02T18:11:07+00:00",
+      "summary": "The color institute said it chose “Pantone 14-4812 Aqua Splash” because it is a “buoyant hue that refreshes and revitalizes.” It is a blend of blue ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone names “Aqua Splash” its 2027 Color of the Year. | Artsy",
+      "url": "https://www.artsy.net/article/artsy-editorial-pantone-names-aqua-splash-2027-color-year",
+      "source": "www.artsy.net",
+      "published_at": "2026-12-02T17:58:28+00:00",
+      "summary": "The company describes the color as sitting at “the intersection of technology, nature, and emotional well-being.” The new color choice, officially ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone names 'Aqua Splash' as 2027 Color of the Year | FOX 4 Dallas-Fort Worth",
+      "url": "https://www.fox4news.com/news/pantone-names-aqua-splash-2027-color-year",
+      "source": "www.fox4news.com",
+      "published_at": "2026-12-02T17:01:06+00:00",
+      "summary": "Pantone announced \"Aqua Splash\" as its 2027 Color of the Year, describing it as a \"waterborne blue-green hue that refreshes and revives.\""
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone Names Aqua Splash Its 2027 Color of the Year | BeautyMatter",
+      "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year",
+      "source": "beautymatter.com",
+      "published_at": "2026-12-02T16:55:10+00:00",
+      "summary": "Pantone partnered with Mozi Wash, Bath & Body Works, and DSM-Firmenich on collaborations to bring the color to life. Aqua blue is making a splash in ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Celebrities Already Adore Pantone's 2027 Color of the Year | Marie Claire",
+      "url": "https://www.marieclaire.com/fashion/celebrity-style/pantone-2027-color-of-the-year-aqua-splash/",
+      "source": "www.marieclaire.com",
+      "published_at": "2026-12-02T16:55:02+00:00",
+      "summary": "Take a Bow, Cloud Dancer—The 2027 Pantone Color of the Year Is Already a Signature Celebrity Shade ... The summery hue is getting a season-defying ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "The Pantone Color of the Year 2027 Is Aqua Splash - Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/the-pantone-color-of-the-year-2027-is-aqua-splash",
+      "source": "metalmagazine.eu",
+      "published_at": "2026-12-02T16:11:09+00:00",
+      "summary": "Pantone has named Aqua Splash its Color of the Year 2027. The blue-green was already making a splash on spring/summer runways, from Chanel and ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Aqua Splash: 5 trends that paved the way for Pantone's 2027 Color of the Year - Tatler Asia",
+      "url": "https://www.tatlerasia.com/style/fashion/aqua-splash-trends-pantone-2027-color-of-the-year",
+      "source": "www.tatlerasia.com",
+      "published_at": "2026-12-02T16:03:56+00:00",
+      "summary": "Discover the five major pop culture, fashion and interior trends that propelled Aqua Splash to Color of the Year. The global design industry has ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Los Angeles Has Long Been a Fan of the 2027 Pantone Color of the Year - LAmag",
+      "url": "https://lamag.com/style/aqua-splash-2027-pantone-color-of-the-year-around-los-angeles/",
+      "source": "lamag.com",
+      "published_at": "2026-12-02T15:53:59+00:00",
+      "summary": "... Color Institute Executive Director Leatrice Eiseman. “An expansive aqua shade evocative of vast sea waters, PANTONE 14-4812 Aqua Splash ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "How Pantone actually makes money: the business behind Color of the Year",
+      "url": "https://qz.com/how-pantone-actually-makes-money",
+      "source": "qz.com",
+      "published_at": "2026-12-02T15:41:50+00:00",
+      "summary": "Pantone's revenue comes from color guides that fade, Adobe licensing, partner products and a color system brands rely on."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone Color of the Year 2027: Aqua Splash | WatchTime",
+      "url": "https://www.watchtime.com/brands/automatic-watches/pantone-color-of-the-year-2027-aqua-splash-watches",
+      "source": "www.watchtime.com",
+      "published_at": "2026-12-02T15:33:49+00:00",
+      "summary": "Here are five current watches that prove aqua hues have long found their place in watchmaking. Pantone Color 2027 Aqua Splash. © Pantone."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone Reveals Aqua Splash as Its 2027 Color of the Year - Reader's Digest",
+      "url": "https://www.rd.com/article/pantone-reveals-2027-color-of-the-year-aqua-splash/",
+      "source": "www.rd.com",
+      "published_at": "2026-12-02T15:32:37+00:00",
+      "summary": "The global color authority is moving in a decidedly more colorful direction after selecting Cloud Dancer, a shade of white that generated plenty of ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone's 2027 Color of the Year Is a Relaxing Twist on the Turquoise We Loved in 2010",
+      "url": "https://www.thespruce.com/pantone-2027-color-of-the-year-aqua-splash-12291733",
+      "source": "www.thespruce.com",
+      "published_at": "2026-12-02T15:11:55+00:00",
+      "summary": "Pantone's 2027 Color of the Year is Aqua Splash, an aquamarine that's both dynamic and relaxing. Here's how we'll see it show up in homes."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "4 Ideas for Aqua Splash, the 2027 Pantone Color of the Year - ASI Central",
+      "url": "https://www.asicentral.com/news/strategy/december-2026/4-ideas-for-aqua-splash-the-2027-pantone-color-of-the-year/",
+      "source": "www.asicentral.com",
+      "published_at": "2026-12-02T15:06:18+00:00",
+      "summary": "For the first time, the Pantone Color Institute is pairing a giveback to a water charity with its annual trend announcement."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone's 2027 Color of the Year Is a Splash of Pure Joy - Better Homes & Gardens",
+      "url": "https://www.bhg.com/pantone-color-of-the-year-2027-12291856",
+      "source": "www.bhg.com",
+      "published_at": "2026-12-02T15:06:14+00:00",
+      "summary": "The highly anticipated Pantone Color of the Year 2027 is officially here, and it already has us dreaming of summer."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "\"PANTONE 14-4812 Aqua Splash\" Color of the Year 2027 | Hypebeast",
+      "url": "https://hypebeast.com/2026/12/pantone-14-4812-aqua-splash-color-of-the-year-2027",
+      "source": "hypebeast.com",
+      "published_at": "2026-12-02T15:02:34+00:00",
+      "summary": "PANTONE 14-4812 \"Aqua Splash\" Is the Color of the Year for 2027: The buoyant blue-green hue celebrates fluidity, ecological stewardship, ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "PANTONE 14-4812「Aqua Splash」獲選為2027 年度代表色 - Hypebeast",
+      "url": "https://hypebeast.com/zh/2026/12/pantone-14-4812-aqua-splash-color-of-the-year-2027",
+      "source": "hypebeast.com",
+      "published_at": "2026-12-02T15:02:25+00:00",
+      "summary": "PANTONE 14-4812「Aqua Splash」獲選為2027 年度代表色: 這款充滿活力的藍綠色調頌揚流動性、生態保育及情緒健康，並將於Miami 舉辦免費展覽慶祝。"
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone's Splashy New Color of the Year Trades Controversy for Whimsy - Artnet News",
+      "url": "https://news.artnet.com/art-world/pantone-2027-color-of-the-year-2844152",
+      "source": "news.artnet.com",
+      "published_at": "2026-12-02T14:46:19+00:00",
+      "summary": "Pantone has announced its color of the year for 2027, and people are a whole lot happier than they were last year."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Drowning in Pantone's Color of the Year - The Atlantic",
+      "url": "https://www.theatlantic.com/ideas/2026/12/aqua-splash-2026-color/689616/",
+      "source": "www.theatlantic.com",
+      "published_at": "2026-12-02T14:32:03+00:00",
+      "summary": "An illustration of a crystal ball featuring a spectrum of colors. Illustration by The Atlantic. Source: Getty. December 2, 2026, 8 AM ET."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Pantone's 2027 Colour of the Year was everywhere this summer. Will it live on?",
+      "url": "https://www.ctvnews.ca/lifestyle/article/pantones-2027-colour-of-the-year-was-everywhere-this-summer-will-it-live-on/",
+      "source": "www.ctvnews.ca",
+      "published_at": "2026-12-02T14:24:37+00:00",
+      "summary": "... color of the year 2027 aqua splash The colour experts at Pantone suspect 'Aqua Splash' will dominate 2027. (Pantone via CNN Newsource). Fashion is ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "全台首所「AI 社大」在新北市誕生東海與游榮吉教育基金會合作得「世界學堂」讓樹林見樹又見林",
+      "url": "https://www.storm.mg/article/11186828",
+      "source": "www.storm.mg",
+      "published_at": "2026-12-02T04:15:45+00:00",
+      "summary": "沈中元指出，台灣的AI 發展從第一波半導體研發與科技產業的技術競逐，走到第二波AI 進入大專院校及高中課堂。他所提出的「第三波AI 教育」，是把學習場域擴及 ..."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "Does RAYE Know Her Lyrics? - YouTube",
+      "url": "https://www.youtube.com/watch?v=eCyz6sh1fUk",
+      "source": "www.youtube.com",
+      "published_at": "2026-12-02T04:05:29+00:00",
+      "summary": "Josh Johnson. New. 52K views · 13:05 · Go to channel Courtney Presto. I analyzed Beyoncé's color psychology and... Courtney Presto. New. 4.1K views."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "挑戰高難度數學題誰更穩？研究：真人老師完勝AI 家教，學生壓力差逾3 倍",
+      "url": "https://technews.tw/2026/12/02/human-teachers-vs-ai-tutors-comparison/",
+      "source": "technews.tw",
+      "published_at": "2026-12-02T03:38:20+00:00",
+      "summary": "研究團隊也提醒，這項實驗的樣本規模有限，且僅在單一教育機構、使用單一AI 工具並於短時間內進行測試，尚無法直接推論至所有學習情境。不過，這份研究仍傳遞出 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "台南一中神通資科打造「大南方AI生態實驗室」 挹注經費培育未來科技人才 - 勢傳媒",
+      "url": "https://chinatrends.news/archives/99523",
+      "source": "chinatrends.news",
+      "published_at": "2026-12-02T03:35:27+00:00",
+      "summary": "... AI教師增能工作坊、導入Google Gemini AI認證課程，持續深化人工智慧於教學與學習上的應用。2026年舉辦的高中生SDGs探究與實作學習成果國際研討會中，學生亦 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "Google校園政策遭質疑家長控訴Gemini危害學生學習 - 中央廣播電臺",
+      "url": "https://www.rti.org.tw/news?uid=3&pid=1055045",
+      "source": "www.rti.org.tw",
+      "published_at": "2026-12-02T03:02:53+00:00",
+      "summary": "一群家長1日對Alphabet旗下谷歌(Google)提起訴訟，指控這家公司為學校推出的產品政策，目的在迫使學生使用其人工智慧(AI)聊天機器人Gemini，並藉此在AI競爭 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "AI素養教育再升級！ LG推素養遊戲教材培養新世代獨立思辨力 - 墨新聞",
+      "url": "https://more-news.tw/782789/",
+      "source": "more-news.tw",
+      "published_at": "2026-12-02T03:02:23+00:00",
+      "summary": "台灣LG電子董事長金建一表示：「對LG而言，教育公益的價值，並不會因為一次活動就結束，資源能否真正回應需求、在孩子的生活與學習中持續發揮作用，是更重要的事 ..."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "Pantone's Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?",
+      "url": "https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027",
+      "source": "www.vogue.com",
+      "published_at": "2026-12-02T03:00:28+00:00",
+      "summary": "WGSN's Riberti notes that blue, more often than not, is the color of choice for both women and men, according to color psychology, because of its ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "AI 浪潮、高齡少子化來襲教育部邀嚴長壽分享經驗 - 經濟日報",
+      "url": "https://money.udn.com/money/story/7307/9914916?from=edn_newest_index",
+      "source": "money.udn.com",
+      "published_at": "2026-12-02T02:54:46+00:00",
+      "summary": "教育部次長劉國偉出席大會，並對教育基金會工作者表達肯定與感謝。 劉國偉指出，終身學習圈長期秉持「交流、學習、成長、合作 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "從AI學習到親子關係北市論壇探討數位教養 - Yahoo新聞",
+      "url": "https://tw.news.yahoo.com/%E5%BE%9Eai%E5%AD%B8%E7%BF%92%E5%88%B0%E8%A6%AA%E5%AD%90%E9%97%9C%E4%BF%82-%E5%8C%97%E5%B8%82%E8%AB%96%E5%A3%87%E6%8E%A2%E8%A8%8E%E6%95%B8%E4%BD%8D%E6%95%99%E9%A4%8A-024514175.html",
+      "source": "tw.news.yahoo.com",
+      "published_at": "2026-12-02T02:54:17+00:00",
+      "summary": "隨著生成式人工智慧（AI）與社群媒體融入日常生活及學習，如何引導孩子善用科技，同時維持健康的親子關係，成為現代家庭與教育現場的重要課題。"
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "高市勞大135門課程12/5起報名新增20門特色班 - 樂上新聞網",
+      "url": "https://news111.com.tw/news/47/13940",
+      "source": "news111.com.tw",
+      "published_at": "2026-12-02T02:54:05+00:00",
+      "summary": "想學習最新AI工具、提升職場競爭力，或下班後培養多元生活興趣？高雄市勞工大學第65期課程將於12月5日起正式開放線上報名，至12月18日截止。"
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "台南一中神通資科打造「大南方AI生態實驗室」 挹注經費培育未來科技人才 - 新頭條新聞",
+      "url": "https://www.thehubnews.net/archives/690924",
+      "source": "www.thehubnews.net",
+      "published_at": "2026-12-02T02:44:55+00:00",
+      "summary": "實驗室亦將朝向區域教育資源共享的方向發展，未來規劃透過算力共享、跨校工作坊及專題成果交流，帶動南部高中AI教育發展，逐步形成跨校、跨域及產學合作的AI學習 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "AI提升課業效率學生自主學習能力受關注 - PeoPo 公民新聞",
+      "url": "https://www.peopo.org/news/865394",
+      "source": "www.peopo.org",
+      "published_at": "2026-12-02T02:33:31+00:00",
+      "summary": "根據經濟合作暨發展組織（OECD）2026年發布的《Digital Education Outlook》，生成式AI能提供個人化學習協助並改善學習回饋，但學生若過度依賴AI，可能降低主動 ..."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "Martha Stewart's Vintage Pots Embrace Pantone's Aqua Splash | Homes and Gardens",
+      "url": "https://www.homesandgardens.com/celebrity-homes/martha-stewart-pantone-aqua-splash-vintage-pots",
+      "source": "www.homesandgardens.com",
+      "published_at": "2026-12-02T02:31:39+00:00",
+      "summary": "Color psychologist J. Nichole Smith explains: 'If you want to feel calm in a space, most color psychology experts would recommend you reach for a ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "長者免費AI課程｜港大主辦有證書！60歲可報讀7堂學AI應用/防騙/創意用法（附報名方法）",
+      "url": "https://www.mytvsuper.com/tc/scoopplus/lifestyle/elderly/17961132410945/%E7%94%9F%E6%B4%BB-%E9%95%B7%E8%80%85%E5%85%8D%E8%B2%BBAI%E8%AA%B2%E7%A8%8B-%E6%B8%AF%E5%A4%A7%E4%B8%BB%E8%BE%A6%E6%9C%89%E8%AD%89%E6%9B%B8-60%E6%AD%B2%E5%8F%AF%E5%A0%B1%E8%AE%80-7%E5%A0%82%E5%AD%B8AI%E6%87%89%E7%94%A8-%E9%98%B2%E9%A8%99-%E5%89%B5%E6%84%8F%E7%94%A8%E6%B3%95-%E9%99%84%E5%A0%B1%E5%90%8D%E6%96%B9%E6%B3%95-",
+      "source": "www.mytvsuper.com",
+      "published_at": "2026-12-02T02:13:40+00:00",
+      "summary": "第五節（解開生活難題）： 學習與AI的進階互動策略; 第六節（活出自主精彩）： 展示個人項目成果，用AI助力幸福生活. 出席5堂可獲發證書."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "【創新視界】AI助釐清思考教師帶領深入探究- 教育- 香港文匯報",
+      "url": "https://www.wenweipo.com/a/202612/02/AP6b0f2a11e4b028ec019664ed.html",
+      "source": "www.wenweipo.com",
+      "published_at": "2026-12-02T02:13:06+00:00",
+      "summary": "人工智能（AI）愈來愈擅長回答問題，我們卻更在意：學生能否說清楚答案背後的理據？筆者所在企業透過「教育局× 數碼港：創新及數字科技學習夥伴計劃」，與聖 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "如何培養學生做AI的主人 - 人民网教育",
+      "url": "http://edu.people.com.cn/BIG5/n1/2026/1202/c1006-40844300.html",
+      "source": "edu.people.com.cn",
+      "published_at": "2026-12-02T02:05:01+00:00",
+      "summary": "隨著人工智能加速融入教育，中小學生用AI輔助學習、寫作業早已不是什麼新鮮事。2025年中國青少年研究中心對全國七省市8500余名中小學生的調查顯示，超六成受訪 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "紐約禁用、PISA卻要考！3 年後AI 大考小五到國一生，孩子準備好了嗎？ - 翻轉教育",
+      "url": "https://flipedu.parenting.com.tw/article/011241?rec=n2i&from_id=003193&from_index=1",
+      "source": "flipedu.parenting.com.tw",
+      "published_at": "2026-12-02T01:58:33+00:00",
+      "summary": "疫情期間轉為遠距教學，讓我親眼目睹科技落差對學生的衝擊，促使我攻讀學習設計碩士，並在實習期間加入TeachAI 計畫，參與開發歐盟與OECD 的AI 素養框架。 這段 ..."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "Mozi Expands its Scented Laundry Care Collection with MOZI x PANTONE Aqua Splash, an ...",
+      "url": "https://www.streetinsider.com/PRNewswire/Mozi+Expands+its+Scented+Laundry+Care+Collection+with+MOZI+x+PANTONE+Aqua+Splash%2C+an+Ocean-Inspired+Fragrance+that+Refreshes+Well+Beyond+the+Laundry+Room/27418368.html",
+      "source": "www.streetinsider.com",
+      "published_at": "2026-12-02T01:31:04+00:00",
+      "summary": "... Color of the Year, Fashion Runway Color Trend Reports, color psychology and more. PANTONE B2B Licensing incorporates the PANTONE Color System into ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "跨學科教育國際論壇學者提醒留意學生用AI動機 - 星島頭條",
+      "url": "https://www.stheadline.com/daily-education/3643251/%E8%B7%A8%E5%AD%B8%E7%A7%91%E6%95%99%E8%82%B2%E5%9C%8B%E9%9A%9B%E8%AB%96%E5%A3%87%E5%AD%B8%E8%80%85%E6%8F%90%E9%86%92%E7%95%99%E6%84%8F%E5%AD%B8%E7%94%9F%E7%94%A8AI%E5%8B%95%E6%A9%9F",
+      "source": "www.stheadline.com",
+      "published_at": "2026-12-02T01:07:10+00:00",
+      "summary": "香港心理學會註冊輔導心理學家張燕鈴出席「引領AI時代學校發展：願景、實踐與夥伴協作」為題的主題論壇，提醒前線教師留意學生使用AI學習的狀況，防範「能力退化 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "跨界推動「數位教養微論壇」，臺北市家庭教育中心攜手產官學媒等教育夥伴 - 台北市政府",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=AEBD6331B32DCBB7",
+      "source": "www.gov.taipei",
+      "published_at": "2026-12-02T00:17:17+00:00",
+      "summary": "系列微論壇由保羅教育文教基金會執行長劉容襄博士擔綱主持人與深度訪談人，依序針對「AI學習應用」、「父職共同照顧」與「社會情緒學習（SEL）」三大核心 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "聖公會聖多馬小學百年樹人智慧領航智慧AI校園跨學科探究擴闊視野 - 荷花Eugenebaby",
+      "url": "https://www.eugenebaby.com/articleList/%E5%8D%87%E5%AD%B8%E6%95%99%E8%82%B2/%E8%81%96%E5%85%AC%E6%9C%83%E8%81%96%E5%A4%9A%E9%A6%AC%E5%B0%8F%E5%AD%B8",
+      "source": "www.eugenebaby.com",
+      "published_at": "2026-12-01T22:58:49+00:00",
+      "summary": "聖公會聖多馬小學創校逾百年，秉承「非以役人，乃役於人」的校訓，以全人教育培育孩子。學校大力發展智慧校園，將AI 融入數學、運動與跨學科探究，讓學習化身 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "AI能做出色功課大學還在教甚麼？",
+      "url": "https://paper.hket.com/article/4234178/AI%E8%83%BD%E5%81%9A%E5%87%BA%E8%89%B2%E5%8A%9F%E8%AA%B2%20%E5%A4%A7%E5%AD%B8%E9%82%84%E5%9C%A8%E6%95%99%E7%94%9A%E9%BA%BC%EF%BC%9F?mtc=h0003",
+      "source": "paper.hket.com",
+      "published_at": "2026-12-01T22:37:54+00:00",
+      "summary": "AI「學習教練」Prof E會透過提問，引導學生反思：甚麼發現令你意外？你改變了甚麼想法？下一步如何驗證？我們亦安排學生與真實用家、業界人士及隊友交流，讓科技 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "AI For Beginners - 12 週學習人工智能的全面指南-- Techritual 香港台灣",
+      "url": "https://www.techritual.com/2026/12/01/599267/",
+      "source": "www.techritual.com",
+      "published_at": "2026-12-01T22:07:46+00:00",
+      "summary": "GitHub 上的AI For Beginners 專案正是為了填補這個空白，提供一個為期12 週、包含24 課的課程，讓所有人都能夠接觸和學習人工智能的基本概念和技術。 全面的 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "三星、LG 參與研發，南韓擬為機器人學習數據訂國家標準，解決跨企業難共享問題",
+      "url": "https://techorange.com/2026/12/01/government-korean-agency-technology-standards-establish-ai-robot-learning-data/",
+      "source": "techorange.com",
+      "published_at": "2026-12-01T21:42:42+00:00",
+      "summary": "南韓政府近日宣布，將為人形機器人等AI 機器人的學習數據建立國家標準，也就是韓國產業標準（Korean Industrial Standards，KS），統一各企業使用的數據結構 ..."
+    }
+  ]
 }
