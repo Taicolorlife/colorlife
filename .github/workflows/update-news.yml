@@ -71,13 +71,32 @@ jobs:
               value = child(node, name)
               return ''.join(value.itertext()).strip() if value is not None else ''
 
-          def category_from_title(title):
-              normalized = re.sub(r'\s+', '', title).casefold()
-              # A Google Alerts feed title contains its original alert query.
-              for category in CATEGORIES:
-                  if category['name'].casefold() in normalized:
-                      return category['id']
-              raise ValueError('Unrecognized Google Alerts feed title: ' + title)
+          FEED_CATEGORIES = {
+              '9096331103681265855': 'color-psychology',
+              '16445985547973540376': 'ai-effects',
+              '762068992082586163': 'color',
+          }
+          # Paste the new color psychology RSS URL between these quotes.
+          COLOR_PSYCHOLOGY_RSS = 'https://www.google.com/alerts/feeds/10594208169593525725/16705422977282909136'
+          if COLOR_PSYCHOLOGY_RSS.strip():
+              new_url = COLOR_PSYCHOLOGY_RSS.strip()
+              parsed = urllib.parse.urlsplit(new_url)
+              if parsed.scheme != 'https' or parsed.hostname not in ('www.google.com.tw', 'www.google.com'):
+                  raise ValueError('Please use the Google Alerts RSS feed URL, not the alerts settings page')
+              if not re.fullmatch(r'/alerts/feeds/10594208169593525725/[0-9]+/?', parsed.path):
+                  raise ValueError('Invalid Google Alerts RSS feed path')
+              feed_id = parsed.path.rstrip('/').rsplit('/', 1)[-1]
+              if feed_id in FEED_CATEGORIES:
+                  raise ValueError('The fourth feed must differ from the three existing feeds')
+              FEEDS.append(new_url)
+              FEED_CATEGORIES[feed_id] = 'color-psychology-en'
+              CATEGORIES.append({'id': 'color-psychology-en', 'name': 'color psychology'})
+          else:
+              print('::warning::Fourth RSS URL is empty; updating only the three existing alerts.')
+
+          def category_from_url(feed_url):
+              feed_id = urllib.parse.urlsplit(feed_url).path.rstrip('/').rsplit('/', 1)[-1]
+              return FEED_CATEGORIES[feed_id]
 
           def article_url(value):
               parsed = urllib.parse.urlsplit(value)
@@ -118,7 +137,7 @@ jobs:
               if container is None:
                   raise ValueError('Feed channel missing')
               feed_title = clean(text(container, 'title'))
-              category = category_from_title(feed_title)
+              category = category_from_url(feed_url)
               found.add(category)
               feed_info.append({'url': feed_url, 'title': feed_title, 'category': category})
               for entry in container:
@@ -146,7 +165,7 @@ jobs:
           items.sort(key=lambda item: item['published_at'], reverse=True)
           result = {'updated_at': dt.datetime.now(dt.timezone.utc).isoformat(), 'categories': CATEGORIES, 'feeds': feed_info, 'items': items}
           Path('news.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-          print('Fetched', len(items), 'articles across the three original alert categories.')
+          print('Fetched', len(items), 'articles across', len(CATEGORIES), 'configured alert categories.')
           PY
       - name: Commit news.json if changed
         shell: bash
