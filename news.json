@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:17:16.135615+00:00",
+  "updated_at": "2026-12-15T18:09:15.003832+00:00",
   "categories": [
     {
       "id": "color-psychology",
@@ -42,409 +42,445 @@
   ],
   "items": [
     {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "美國工程師打造AI 代寫作業考過視訊口試零學習狂拿大學學位 - 理財周刊",
+      "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/270655",
+      "source": "www.moneyweekly.com.tw",
+      "published_at": "2026-12-15T17:22:34+00:00",
+      "summary": "該名工程師註冊了Newlane University 的通識教育副學士學程，目標是測試一名學生究竟能付出多低的努力依然能拿到學位。他撰寫程式讓AI 代理人接管所有課業，甚至 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "美國工程師打造AI 代寫作業考過視訊口試零學習狂拿大學學位 - 商傳媒",
+      "url": "https://sunmedia.tw/news/technology/1797288571-%E7%BE%8E%E5%9C%8B%E5%B7%A5%E7%A8%8B%E5%B8%AB%E6%89%93%E9%80%A0%20AI%20%E4%BB%A3%E5%AF%AB%E4%BD%9C%E6%A5%AD%E8%80%83%E9%81%8E%E8%A6%96%E8%A8%8A%E5%8F%A3%E8%A9%A6%E3%80%80%E9%9B%B6%E5%AD%B8%E7%BF%92%E7%8B%82%E6%8B%BF%E5%A4%A7%E5%AD%B8%E5%AD%B8%E4%BD%8D",
+      "source": "sunmedia.tw",
+      "published_at": "2026-12-15T17:07:25+00:00",
+      "summary": "一名美國工程師打造客製化AI 代寫全部作業、並在視訊口試時於螢幕題詞，成功在完全沒學習的情況下取得大學學位，遭指控違反學術誠信，校方已展開審查。"
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "竹市數位實驗高中鼓勵學生自主學習動能 - 新頭條新聞",
+      "url": "https://www.thehubnews.net/archives/695822",
+      "source": "www.thehubnews.net",
+      "published_at": "2026-12-15T16:51:50+00:00",
+      "summary": "AI 重點整理 · 新竹市數位實驗高中去年新成立，主打數位實驗教育並使用大量數位科技。 · 數位實驗高中校長陳彥宇表示，數位科技能突破時空限制並增加學習樂趣。"
+    },
+    {
       "category": "color",
       "feed_title": "Google 快訊 - color",
-      "title": "Color-coated steel prices: Chengdu (Dec 13, 2026 18:52) | Mysteel",
-      "url": "https://www.mysteel.net/daily-prices/7278327-color-coated-steel-prices-chengdu",
+      "title": "Insta360's Toast is a pocket-sized color E Ink photo frame | The Verge",
+      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "source": "www.theverge.com",
+      "published_at": "2026-12-15T16:30:33+00:00",
+      "summary": "The Toast is Insta360's new 3.7-inch digital photo frame that uses a low-power color E Ink screen so it can display your photos for months between ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "2027 color trends - oregonlive.com",
+      "url": "https://www.oregonlive.com/galleries/OG23S67IOREKZJQ32NMS7RK2QA/",
+      "source": "www.oregonlive.com",
+      "published_at": "2026-12-15T16:18:50+00:00",
+      "summary": "Color design trends 2027. Contemporary western kitchen. Experts at Neil Kelly design and remodeling company forecast these colors will be seen ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "2024 Full-Color AI Glasses Peak Year: Solve Core Interaction Challenges via Smart Rings ...",
+      "url": "https://eu.36kr.com/en/p/4112914437969540",
+      "source": "eu.36kr.com",
+      "published_at": "2026-12-15T16:04:28+00:00",
+      "summary": "With products like the Rokid Color coming to the market, 2027 will most likely be a big year for full-color AI glasses products. The industry has ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "The Insta360 Toast is a 6-Color 3.7-Inch Portable E-Ink Photo Display | PetaPixel",
+      "url": "https://petapixel.com/2026/12/15/the-insta360-toast-is-a-6-color-3-7-inch-portable-e-ink-photo-display/",
+      "source": "petapixel.com",
+      "published_at": "2026-12-15T15:27:45+00:00",
+      "summary": "The Insta360 Toast is a $75 six-color E Ink photo display with up to 195 days of battery life that is designed to go everywhere with you."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "專家：AI時代助兒童學習與獨立思考 - 巴士的報",
+      "url": "https://www.bastillepost.com/hongkong/article/17403349-%E5%B0%88%E5%AE%B6%EF%BC%9Aai%E6%99%82%E4%BB%A3%E5%8A%A9%E5%85%92%E7%AB%A5%E5%AD%B8%E7%BF%92%E8%88%87%E7%8D%A8%E7%AB%8B%E6%80%9D%E8%80%83",
+      "source": "www.bastillepost.com",
+      "published_at": "2026-12-15T15:25:33+00:00",
+      "summary": "隨著兒童日益接受AI，家長和教育工作者面臨的挑戰，是確保該技術支持學習，而不取代兒童自身的思考。 清華大學教育學院教授張羽認為，即使AI承擔更多任務，培養 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "教育部發布AI教學指引涵蓋不歧視、護隱私等7原則 - 青年日報",
+      "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=652640",
+      "source": "www.ydn.com.tw",
+      "published_at": "2026-12-15T15:04:50+00:00",
+      "summary": "... AI，讓AI成為學習夥伴。 教育部今（15）日表示，9月起已陸續發布針對校長、教師、家長的AI指引，並對國小、國中、高中3個學習階段，推出學生AI學習應用手冊 ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Heather Plants for Autumn Pots and Garden Color - Thursd",
+      "url": "https://thursd.com/posts/gardengirls-heather-plants-autumn-garden",
+      "source": "thursd.com",
+      "published_at": "2026-12-15T15:03:24+00:00",
+      "summary": "As summer color starts to slip away, heather plants step into the spotlight, and the Gardengirls® collection of Calluna vulgaris is my go-to for ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Design Pros Weigh In On Using Pantone Color Of The Year In Your Home - Forbes",
+      "url": "https://www.forbes.com/sites/jamiegold/2026/12/15/design-pros-weigh-in-on-using-pantone-color-of-the-year-in-your-home/",
+      "source": "www.forbes.com",
+      "published_at": "2026-12-15T15:00:59+00:00",
+      "summary": "Pantone's 2027 Color of the Year, Aqua Splash, evokes vacation escapism. The Turett Collective / Costas Picadas; Spencer Gordon. It's that time of ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Poll: What's Your Favorite 2027 GMC Yukon Paint Color? - GM Authority",
+      "url": "https://gmauthority.com/blog/2026/12/poll-whats-your-favorite-2027-gmc-yukon-paint-color/",
+      "source": "gmauthority.com",
+      "published_at": "2026-12-15T14:56:16+00:00",
+      "summary": "The latest 2027 GMC Yukon offers buyers a total of eight different exterior colors. Now, we want to know - what's your favorite 2027 GMC Yukon ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Hybrid Software expands Colorspace with new color management tools",
+      "url": "https://www.labelandnarrowweb.com/breaking-news/hybrid-software-expands-colorspace-with-new-color-management-tools/",
+      "source": "www.labelandnarrowweb.com",
+      "published_at": "2026-12-15T14:53:09+00:00",
+      "summary": "... color policies to ensure consistent reproduction across presses, substrates and printing processes. Color Optimizer and Color Profiler build on ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "從「完蛋了」到年度模型：Google 究竟如何奪回AI 領先地位？｜Lenny's Podcast - BigGo 財經",
+      "url": "https://finance.biggo.com.tw/podcast/fe8bef4401a52522",
+      "source": "finance.biggo.com.tw",
+      "published_at": "2026-12-15T14:48:30+00:00",
+      "summary": "在強化學習中，提示會與設計師的黃金成品配對，再拿模型輸出與參考成品比較。Johnson 說週轉很快：從回饋到新的checkpoint 只要兩天到一週。 對於「下一Token ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "報告：52%台灣民眾使用生成式AI 學歷落差擴大| 產經 - 中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612150340.aspx",
+      "source": "www.cna.com.tw",
+      "published_at": "2026-12-15T14:46:14+00:00",
+      "summary": "AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使用經驗者有85.33%願意投入時間與心力學習AI相關技能，但不同世代的心理感受呈現分化。 google ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Valspar Paint Names Its Community Color of the Year 2026 - Coatings World",
+      "url": "https://www.coatingsworld.com/breaking-news/valspar-paint-names-its-community-color-of-the-year-2026/",
+      "source": "www.coatingsworld.com",
+      "published_at": "2026-12-15T14:35:58+00:00",
+      "summary": "The rich burgundy shade of Red Wine Chilli emerged as the nation's favorite color for the year."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "The Color Palettes Five AD100 Designers Swear By | Architectural Digest",
+      "url": "https://www.architecturaldigest.com/story/the-color-palettes-5-ad100-designers-swear-by",
+      "source": "www.architecturaldigest.com",
+      "published_at": "2026-12-15T14:23:06+00:00",
+      "summary": "Emily Ward, Corey Damen Jenkins, Pamela Shamshiri, Neal Beckstedt, and Lauren Geremia reveal their go-to color palettes—and how they make them ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Splash of Color | G3-4 - TIME for Kids",
+      "url": "https://www.timeforkids.com/g34/splash-of-color/",
+      "source": "www.timeforkids.com",
+      "published_at": "2026-12-15T14:22:02+00:00",
+      "summary": "Pantone's Color of the Year for 2027 will be Aqua Splash. It's a shade of bright blue-green. The color company announced the pick in a press ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Color-coated steel prices: Suzhou (Dec 14, 2026 18:16) | Mysteel",
+      "url": "https://www.mysteel.net/daily-prices/7279550-color-coated-steel-prices-suzhou",
       "source": "www.mysteel.net",
-      "published_at": "2026-12-14T08:56:51+00:00",
-      "summary": "Color-coated steel prices: Chengdu(Dec 13, 2026 18:52),collected from the Mysteel team on the ground across China."
+      "published_at": "2026-12-15T14:19:57+00:00",
+      "summary": "Color-coated steel prices: Suzhou(Dec 14, 2026 18:16),collected from the Mysteel team on the ground across China."
     },
     {
       "category": "color",
       "feed_title": "Google 快訊 - color",
-      "title": "Color-Logic Announces Visualis3R, Version 2.0 - WhatTheyThink",
-      "url": "https://whattheythink.com/news/132816-color-logic-announces-visualis3r-version-20/",
-      "source": "whattheythink.com",
-      "published_at": "2026-12-14T06:49:30+00:00",
-      "summary": "Color-Logic Announces Visualis3R, Version 2.0. Monday, December 14, 2026. Press release from the issuing company. West Chester, OH, USA—Color ..."
+      "title": "Geometry of Light & Color - HUAWEI Global",
+      "url": "https://consumer.huawei.com/en/community/details/topicId-237447/",
+      "source": "consumer.huawei.com",
+      "published_at": "2026-12-15T14:10:32+00:00",
+      "summary": "Shot through glass, this photo shows bold colours and strong shadows coming together."
     },
     {
       "category": "color",
       "feed_title": "Google 快訊 - color",
-      "title": "Honda Super One's purple paint wins Japan's Auto Color Award 2026 | AutoIndustriya",
-      "url": "https://www.autoindustriya.com/auto-industry-news/honda-super-ones-purple-paint-wins-japans-auto-color-award-2026.html",
-      "source": "www.autoindustriya.com",
-      "published_at": "2026-12-14T06:41:08+00:00",
-      "summary": "The Honda Super One and Nissan Elgrand take the top two honors at the 2026 Japan Auto Color Award."
+      "title": "How to Strip Hair Color at Home, According to Hairstylists - Byrdie",
+      "url": "https://www.byrdie.com/how-to-strip-haircolor-at-home-12367862",
+      "source": "www.byrdie.com",
+      "published_at": "2026-12-15T13:59:45+00:00",
+      "summary": "While you have several options for DIY color stripping—from common household products to clarifying shampoo—Papanikolas says that ultimately, nothing ..."
     },
     {
       "category": "color",
       "feed_title": "Google 快訊 - color",
-      "title": "子瑜現身台南早午餐店！ 同款餐點、伴手禮清單曝光",
-      "url": "https://news.pchome.com.tw/entertainment/m00361/20261214/index-79722971056984361006.html",
-      "source": "news.pchome.com.tw",
-      "published_at": "2026-12-14T06:39:39+00:00",
-      "summary": "TWICE成員周子瑜近日造訪台南堤貝街咖啡。（圖／翻攝自堤貝街咖啡Tibet St. Cafe & Color BoBo 台南館臉書）[周刊王CTWANT] 韓國人氣女團TWICE台灣成員周子 ..."
+      "title": "Color the Weather: Brookelyn McLaughlin - WBTW",
+      "url": "https://www.wbtw.com/video/color-the-weather-brookelyn-mclaughlin/12461404/",
+      "source": "www.wbtw.com",
+      "published_at": "2026-12-15T13:56:49+00:00",
+      "summary": "The latest videos from WBTW."
     },
     {
       "category": "color",
       "feed_title": "Google 快訊 - color",
-      "title": "Relic Bronze Is Sherwin-Williams' December Color of the Month | Homes and Gardens",
-      "url": "https://www.homesandgardens.com/decor/paint/sherwin-williams-december-color-of-the-month",
-      "source": "www.homesandgardens.com",
-      "published_at": "2026-12-14T06:10:28+00:00",
-      "summary": "This Understated Sherwin-Williams Yellow Paint Color Makes Any Room Feel Warmer and More Inviting. Meet Relic Bronze: the moody, earthy bronze ..."
+      "title": "Color the Weather for Dec. 15, 2026: Maren - ABC12",
+      "url": "https://www.abc12.com/weather/color/color-the-weather-for-dec-15-2026-maren/video_8102c35d-4436-57b0-b43c-20b86cd406ac.html",
+      "source": "www.abc12.com",
+      "published_at": "2026-12-15T13:42:44+00:00",
+      "summary": "Maren from Owosso Middle School drew \"The Cardinal's Journey\" for the Color the Weather segment on ABC12."
     },
     {
       "category": "color",
       "feed_title": "Google 快訊 - color",
-      "title": "Color of Hockey: Brinson thriving as Princeton freshman, eyes 2030 Olympics | NHL.com",
-      "url": "https://www.nhl.com/news/color-of-hockey-chloe-brinson-thriving-as-princeton-freshman-eyes-2030-olympics",
-      "source": "www.nhl.com",
-      "published_at": "2026-12-14T05:10:11+00:00",
-      "summary": "Douglas joined NHL.com in 2019 and writes about people of color in the sport. Today, he profiles Chloe Brinson, an 18-year-old freshman forward with ..."
+      "title": "Terra Nova makes splash with 2027 Pantone Color of the Year plant list - FloralDaily",
+      "url": "https://www.floraldaily.com/article/9902693/terra-nova-makes-splash-with-2027-pantone-color-of-the-year-plant-list/",
+      "source": "www.floraldaily.com",
+      "published_at": "2026-12-15T13:38:29+00:00",
+      "summary": "The plants bring together cool-toned blooms, aqua and blue-green foliage, and complementary colors that embody the freshness and uplifting presence of ..."
     },
     {
       "category": "ai-effects",
       "feed_title": "Google 快訊 - AI學習",
-      "title": "《教育停聽看》AI時代應有的教育變革 - 台灣醒報",
-      "url": "https://www.anntw.com/articles/20261214-3NdL",
+      "title": "港大研發全港首個AI雙語讀寫障礙支援系統「I-DID」 獲美港專利助學童發掘潛能 - 文匯報",
+      "url": "https://www.wenweipo.com/a/202612/15/AP6b213df9e4b028ec01983589.html",
+      "source": "www.wenweipo.com",
+      "published_at": "2026-12-15T13:18:22+00:00",
+      "summary": "... 學習支援的人工智能系統I-DID。港大圖片. 香港文匯報訊（記者楊梓穎）全球約有7%的小學生因發展性讀寫障礙而在學習上遇到困難。傳統的評估與介入方案往往採用 ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "These Color Trends Will Define Fashion In 2027 - The Zoe Report",
+      "url": "https://www.thezoereport.com/fashion/2027-color-trends",
+      "source": "www.thezoereport.com",
+      "published_at": "2026-12-15T13:17:13+00:00",
+      "summary": "After all, Pantone just named “Aqua Splash” its Color of the Year, while Pinterest included “Royalberry” — a bold pairing of rich purple and ripe red ..."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "Color-Logic Announces Visualis3R, Version 2.0 - The Cannata Report -",
+      "url": "https://www.thecannatareport.com/color-logic-visualis3r-version-two/",
+      "source": "www.thecannatareport.com",
+      "published_at": "2026-12-15T12:52:55+00:00",
+      "summary": "Visualization software upgrade brings together expanded print embellishment simulation, realistic material surfaces, and more, says Color-Logic."
+    },
+    {
+      "category": "color",
+      "feed_title": "Google 快訊 - color",
+      "title": "A Benjamin Moore Color Expert Reveals the 4 Paint Shades She Comes Back to Again and Again",
+      "url": "https://www.realsimple.com/benjamin-moore-expert-favorite-paint-colors-12259227",
+      "source": "www.realsimple.com",
+      "published_at": "2026-12-15T12:52:27+00:00",
+      "summary": "Benjamin Moore color expert Hannah Yeo shares her four all-time favorite paint colors, from timeless neutrals to bold hues, plus her tips for ..."
+    },
+    {
+      "category": "color-psychology",
+      "feed_title": "Google 快訊 - 色彩心理",
+      "title": "疲れた心に寄り添う写真集、絶景と色彩心理学で癒す一冊 - 公募ガイド",
+      "url": "https://koubo.jp/article/150720",
+      "source": "koubo.jp",
+      "published_at": "2026-12-15T12:30:48+00:00",
+      "summary": "色彩心理学と絶景写真が心をそっと包む一冊 · 気になる色の変化は心のサインかもしれない · 絶景写真と名言を組み合わせた理由 · 気分で選べる全5章構成の内容."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "善用AI打造高效學習工作流臺師大工作坊傳授時間管理技巧 - 中央社",
+      "url": "https://www.cna.com.tw/postwrite/chi/453082",
+      "source": "www.cna.com.tw",
+      "published_at": "2026-12-15T11:44:16+00:00",
+      "summary": "如何在課業、社團與生活之間取得平衡？國立臺灣師範大學教務處教學發展中心於11月27日晚間舉辦「AI時間管理與學習工作流」線上工作坊，邀請牧人學園創辦人阿 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "教育部推AI學習應用手冊提升教師教學應用知能及學生素養 - 自由時報",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5673611",
+      "source": "news.ltn.com.tw",
+      "published_at": "2026-12-15T11:16:44+00:00",
+      "summary": "教育部於今年起推動「115至118年AI人才方舟計畫」，系統性提升教師AI教學應用知能及學生AI素養，後續也發布《校長數位與AI學習領導指引》、《教師數位與AI ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "Mark Cuban 表示工作時應避免的AI 錯誤",
+      "url": "https://www.businessinsider.tw/article/11062",
+      "source": "www.businessinsider.tw",
+      "published_at": "2026-12-15T11:03:02+00:00",
+      "summary": "Mark Cuban 警告不要把AI 當成逃避學習的工具。 · 這位億萬富豪表示，那些利用AI 將工作自動化、藉此不再親自處理工作的人，最終可能會陷入困境。 · 今日提示：先 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "台灣網路報告：AI使用首度過半使用效益與協作能力形成新數位落差 - CTIMES",
+      "url": "http://www.ctimes.com.tw/dispart.asp?O=HKACFB53HNGARA00NJ",
+      "source": "www.ctimes.com.tw",
+      "published_at": "2026-12-15T10:45:26+00:00",
+      "summary": "台灣網路資訊中心董事暨執行長余若凡於活動開場時表示：「今年的調查主題是『數位共生』。過半民眾已經使用AI，帶來的效率與學習機會是真實的，但使用效益與協作 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "當AI 加速答案取得，人才更需從試錯與探索中培養工程直覺——專訪清華大學電機系楊尚達主任",
+      "url": "https://blog.104.com.tw/?post_type=post&p=276369",
+      "source": "blog.104.com.tw",
+      "published_at": "2026-12-15T10:40:16+00:00",
+      "summary": "當企業愈早參與人才培育，學生便愈有機會在求學階段理解課堂所學的知識，如何在產業中發揮作用。然而，這樣的學習經驗，是否也可能讓學生過早以特定的產業視角 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "高雄推動學力提升三大策略整合科技評量、跨學制閱讀平台與AI協作全面扎根學生未來競爭力",
+      "url": "https://g10.village.tw/uninews_view.php?new_sn=152988",
+      "source": "g10.village.tw",
+      "published_at": "2026-12-15T09:52:43+00:00",
+      "summary": "【國際環宇時報/黃婉柔屏東報導】高雄市教育局重視培養孩子面對AI世代的競爭力，從扎根學力開始，整合「學習診斷、閱讀扎根、評量引導」三大策略，自115學 ..."
+    },
+    {
+      "category": "ai-effects",
+      "feed_title": "Google 快訊 - AI學習",
+      "title": "企業用AI改善流程與管理需依據雇主AI指引- 台灣醒報Awakening News Networks",
+      "url": "https://www.anntw.com/articles/20261215-l2Hi",
       "source": "www.anntw.com",
-      "published_at": "2026-12-14T05:07:36+00:00",
-      "summary": "12月初，美國加州大學柏克萊分校、亞利桑那州立大學、美利堅大學及伊隆大學，在Google支持下共同成立AI教育觀測站，透過實證研究了解AI對教學及學習的影響， ..."
+      "published_at": "2026-12-15T09:33:44+00:00",
+      "summary": "勞動部15日發布「雇主AI指引」，盼雇主使用AI時必須兼顧勞工權益。指引中有使用情境範例、法規彙整表與填寫風險評估範例，同時也提供勞工學習AI資源。 不利 ..."
     },
     {
       "category": "ai-effects",
       "feed_title": "Google 快訊 - AI學習",
-      "title": "AI 教父預言落空！美國放射科醫師年薪攀至57 萬美元還是缺人 - TechNews 科技新報",
-      "url": "https://technews.tw/2026/12/14/a-decade-after-the-godfather-of-ai-said-radiologists-were-obsolete-their-salaries-are-up-to-571k-and-demand-is-growing-fast/",
-      "source": "technews.tw",
-      "published_at": "2026-12-14T05:07:18+00:00",
-      "summary": "... 醫師人數反增約10%，平均薪酬達57.1 萬美元，職缺仍難補人。 Geoffrey Hinton 在2016 年於多倫多機器學習研討會表示，AI 五年至最多十年內會比人類更擅長..."
+      "title": "台中市發布AI教育教學綱要支持教師導入AI教育讓科技成為教學與學習助力",
+      "url": "https://n.yam.com/Article/20261215994518",
+      "source": "n.yam.com",
+      "published_at": "2026-12-15T09:30:49+00:00",
+      "summary": "【記者簡伊伶／臺中報導】因應人工智慧（AI）快速發展，台中市政府教育局於今（15）日正式發布《台中."
     },
     {
       "category": "ai-effects",
       "feed_title": "Google 快訊 - AI學習",
-      "title": "淡江雙語計畫躍升社科標竿教部年補助900萬導入AI與科技情境學習 - 中央社",
-      "url": "https://www.cna.com.tw/postwrite/chi/452909",
-      "source": "www.cna.com.tw",
-      "published_at": "2026-12-14T05:07:14+00:00",
-      "summary": "淡江大學表示，未來7年將以制度化治理為核心，並結合生成式AI與AR/VR技術打造沉浸式學習環境，全面強化學生的職場與國際英語實戰力。 淡江與美國在台協會（AIT ..."
+      "title": "OpenAI工程師披露爭議性實驗：派AI全程「代讀」網上大學！歷時逾年成功考獲副學士學位",
+      "url": "https://businessfocus.io/article/367776/openai%E5%B7%A5%E7%A8%8B%E5%B8%AB-%E7%88%AD%E8%AD%B0%E6%80%A7%E5%AF%A6%E9%A9%97-ai%E4%BB%A3%E8%AE%80%E7%B6%B2%E4%B8%8A%E5%A4%A7%E5%AD%B8",
+      "source": "businessfocus.io",
+      "published_at": "2026-12-15T09:29:59+00:00",
+      "summary": "Riley Walz於2022年ChatGPT面世後不久便從大學輟學，其後從舊同學口中得知，現時大學生利用AI作弊的情況極為普遍，且幾乎不會被發現。為了測試在完全不學習的 ..."
     },
     {
       "category": "ai-effects",
       "feed_title": "Google 快訊 - AI學習",
-      "title": "臺師大科技系專題成果展台灣知識庫產學共培打造AI教育新典範 - 中央社",
-      "url": "https://www.cna.com.tw/postwrite/chi/452886",
-      "source": "www.cna.com.tw",
-      "published_at": "2026-12-14T05:05:22+00:00",
-      "summary": "國立臺灣師範大學科技應用與人力資源發展學系12日舉辦116級學生專題製作成果發表會，共展出14組創新作品，涵蓋人工智慧、STEAM科技教育、社會情緒學習（SEL）、 ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Pantone 2027年度代表色水漾藍來了！FENDI經典包換上夢幻藍綠色| 聯合新聞網",
-      "url": "https://udn.com/news/story/7270/9938900",
-      "source": "udn.com",
-      "published_at": "2026-12-14T04:47:28+00:00",
-      "summary": "隨著全球色彩權威機構Pantone揭曉2027年度代表色PANTONE 14-4812 水漾藍（Aqua Splash），清透藍綠色調也成為時尚圈矚目焦點。義大利精品品牌FENDI精選多款 ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Color of Hockey: Kings ad for Heritage jersey shows sport's changing face | NHL.com",
-      "url": "https://www.nhl.com/news/color-of-hockey-kings-highlight-diversity-with-heritage-jersey-ad-309110440",
-      "source": "www.nhl.com",
-      "published_at": "2026-12-14T04:46:02+00:00",
-      "summary": "Douglas joined NHL.com in March and will be writing about people of color in the game. Today, he profiles Lincoln Brown, a 12-year-old girl who ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Brown Eggs Aren't Healthier Than White Ones. The USDA Says Shell Color Comes Down to ...",
-      "url": "https://graziamagazine.com/us/articles/brown-eggs-arent-healthier-than-white-ones-the-usda-says-shell-color-comes-down-to-the-hens-breed-25497/",
-      "source": "graziamagazine.com",
-      "published_at": "2026-12-14T04:39:22+00:00",
-      "summary": "Brown Eggs Aren't Healthier Than White Ones. The USDA Says Shell Color Comes Down to the Hen's Breed ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "10 Perfect Game Boy Games Forgotten by Time - CBR",
-      "url": "https://www.cbr.com/perfect-game-boy-games-forgotten-by-time/",
-      "source": "www.cbr.com",
-      "published_at": "2026-12-14T04:34:26+00:00",
-      "summary": "There were many different Game Boy consoles released by Nintendo. The original made handheld gaming fun, the Color version was a much-needed ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Hair Color Fading Fast? Consider These Pro Tips Before Getting a Dye Job - MEGA",
-      "url": "https://mega-asia.com/beauty/discoveries/hair-color-maintenance-tips-with-cream-silk-pro-salon/",
-      "source": "mega-asia.com",
-      "published_at": "2026-12-14T04:29:01+00:00",
-      "summary": "Hair stylist Mark Rosales shares what to consider before dyeing or coloring your hair, like hair porosity, and how to maintain color with Cream ..."
+      "title": "中市發布AI教育教學綱要協助教師循序漸進導入AI教育 - 臺中市政府",
+      "url": "https://www.taichung.gov.tw/3432344/post",
+      "source": "www.taichung.gov.tw",
+      "published_at": "2026-12-15T09:08:43+00:00",
+      "summary": "綱要由教育局委託國立台中教育大學李政軒教授研擬，以「人文引領AI，思辨實踐樂學」為願景，規劃「AI倫理責任、AI概念理解、AI實務應用、AI協作思維及AI賦能學習 ..."
     },
     {
       "category": "ai-effects",
       "feed_title": "Google 快訊 - AI學習",
-      "title": "【不寫程式也能建AI 代理】Zenzap 讓一般員工自建代理，不必再排隊等IT 部門",
-      "url": "https://techorange.com/2026/12/14/ai-agent-without-engineer-zenzap/",
-      "source": "techorange.com",
-      "published_at": "2026-12-14T04:26:51+00:00",
-      "summary": "首先，企業員工之間經常面臨「上下文隔離」問題，比方說產品經理在孤立的網頁介面中設計提示詞，而工程主管、客戶經理或其他同事，即無法從中學習並取得資訊， ..."
+      "title": "淡江BEST II獲900萬補助躍升社科標竿計畫將導入AR/VR與AI情境學習 - 墨新聞",
+      "url": "https://more-news.tw/793781/",
+      "source": "more-news.tw",
+      "published_at": "2026-12-15T09:07:57+00:00",
+      "summary": "配合本校「AI＋SDGs＝∞」及「ESG＋AI＝∞」校務發展願景，BEST II計畫將進一步整合生成式AI、語音辨識、數位寫作工具及AR/VR沉浸式學習資源。全英語教學推動 ..."
     },
     {
       "category": "ai-effects",
       "feed_title": "Google 快訊 - AI學習",
-      "title": "吳恩達：AI聊天機器人對學習糟透了！研究發現：用AI練習，考試反落後17%還不自知",
-      "url": "https://today.line.me/tw/v3/article/oqG8yD6",
-      "source": "today.line.me",
-      "published_at": "2026-12-14T04:18:36+00:00",
-      "summary": "AI讓各種知識變得唾手可得，但用AI來學習可能讓人越學越少，更可怕的是自己還不自知。史丹佛大學兼任教授、Google Brain與Coursera共同創辦人吳恩達近日在 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "用AI學習反而變笨？吳恩達：AI聊天機器人讓人越學越少！ - 數位時代",
-      "url": "https://www.bnext.com.tw/article/93480/andrew-ng-ai-chatbots-learning-loss",
-      "source": "www.bnext.com.tw",
-      "published_at": "2026-12-14T04:14:20+00:00",
-      "summary": "吳恩達直言AI聊天機器人對學習糟透了。賓大華頓研究發現，用ChatGPT練習的學生練習成績大增，但沒了AI，考試反而落後17%，還毫不自覺。"
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "教育部學術網路100G升到400G 打造AI學研高速新紀元 - 中央廣播電臺",
-      "url": "https://www.rti.org.tw/news?uid=3&pid=1057309",
-      "source": "www.rti.org.tw",
-      "published_at": "2026-12-14T04:10:40+00:00",
-      "summary": "... 學習資源。 教育部次長劉國偉表示，AI時代來臨，科技已經深刻改變我們的教學方式與學術研究模式。他舉出現在有在台東縣的國小三年級學生可以用教育型AI製作3 ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Color 推出歐洲5日5GB eSIM：售價HK$30 -- Techritual 香港台灣",
-      "url": "https://www.techritual.com/2026/12/14/614081/",
-      "source": "www.techritual.com",
-      "published_at": "2026-12-14T04:07:41+00:00",
-      "summary": "Color 推出全新歐洲eSIM 方案，提供5 日有效期同5GB 數據，售價HK$30。適合前往奧地利、捷克、匈牙利及斯洛伐克等地的旅客，啟用方便，隨時上網無需更換SIM ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "2027 法蘭克福國際春季消費品展Ambiente 1 月底登場！年度趨勢「共存」、Raw Color 操刀 ...",
-      "url": "https://www.wowlavie.com/article/260027698",
-      "source": "www.wowlavie.com",
-      "published_at": "2026-12-14T03:45:59+00:00",
-      "summary": "3.1 號館的「室內設計與建築中心（Interior Design & Architecture Hub）」本屆交由Raw Color 操刀，打上他們獨有的色彩印記。他們提出的概念「Shades」一語 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "高雄大學「高教深耕」展現8系教學成果！AI、半導體到老屋再生全面跨域 - 行銷人",
-      "url": "https://www.marketersgo.com/%E5%AA%92%E9%AB%94%E6%96%B0%E8%81%9E/202612/%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8%E3%80%8C%E9%AB%98%E6%95%99%E6%B7%B1%E8%80%95%E3%80%8D%E5%B1%95%E7%8F%BE8%E7%B3%BB%E6%95%99%E5%AD%B8%E6%88%90%E6%9E%9C%EF%BC%81ai%E3%80%81%E5%8D%8A%E5%B0%8E/",
-      "source": "www.marketersgo.com",
-      "published_at": "2026-12-14T03:43:48+00:00",
-      "summary": "在科技跨域應用方面，生命科學系（生科系）副教授葛孟杰、助理教授侯玥如與電機工程學系師長合作，帶領學生學習AI影像辨識及分子檢測技術，並赴清華大學實驗 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "台南夢時代扶輪社捐166萬元助7所偏鄉學校推動AI機器人教育| 大成報Great News",
-      "url": "https://greatnews.com.tw/news_pagein.php?iType=1010&n_id=317446",
-      "source": "greatnews.com.tw",
-      "published_at": "2026-12-14T03:42:52+00:00",
-      "summary": "... AI科技及動手實作的學習機會。 市長黃偉哲表示，從南部科學園區到沙崙智慧綠能科學城，臺南正加速科技產業發展，面對AI帶來的產業變革，人才培育必須及早布局。"
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "How to Draw & Color Clouds Like a 1st Place Winner | Easy Crayon Gradation - YouTube",
-      "url": "https://www.youtube.com/watch?v=oih3tZi6mAk",
-      "source": "www.youtube.com",
-      "published_at": "2026-12-14T03:33:55+00:00",
-      "summary": "How to Draw & Color Clouds Like a 1st Place Winner | Easy Crayon Gradation. @nauranafilata No likes No views 14 min ago. Auto-dubbed."
-    },
-    {
-      "category": "color-psychology-en",
-      "feed_title": "Google Alert - color psychology",
-      "title": "If yellow is your favourite color #shorts - YouTube",
-      "url": "https://www.youtube.com/watch?v=tXAuJBvtC_U",
-      "source": "www.youtube.com",
-      "published_at": "2026-12-14T03:13:42+00:00",
-      "summary": "... #colors #psychology #psychologyfacts # ... If yellow is your favourite color #shorts. @Astrovera-b1b 615 likes ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "新潟車站南口試辦AI虛擬導覽員離線回答觀光問題、免費體驗 - 報新聞",
-      "url": "https://www.contentplatform.info/articles/618013/%E6%96%B0%E6%BD%9F%E8%BB%8A%E7%AB%99%E5%8D%97%E5%8F%A3%E8%A9%A6%E8%BE%A6ai%E8%99%9B%E6%93%AC%E5%B0%8E%E8%A6%BD%E5%93%A1%E3%80%80%E9%9B%A2%E7%B7%9A%E5%9B%9E%E7%AD%94%E8%A7%80%E5%85%89%E5%95%8F%E9%A1%8C/",
-      "source": "www.contentplatform.info",
-      "published_at": "2026-12-14T03:03:21+00:00",
-      "summary": "MetAI在新潟車站南口NINNO3試辦AI虛擬導覽員至2027年2月9日離線運作、學習1萬頁以上資料，約1秒開始回答免費體驗，可用中文、英語等語言問景點與交通."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Then and Now: Blackout for a white Christmas - Dec. 13, 2026 - The Spokesman-Review",
-      "url": "https://www.spokesman.com/then-and-now/2026/dec/13/then-and-now-blackout-for-a-white-christmas/",
-      "source": "www.spokesman.com",
-      "published_at": "2026-12-14T02:46:58+00:00",
-      "summary": "... color: rgb(0, 0, 0); font-family: sans-serif; font-size: 12px; font ... color: initial;\">Since human life began, the light of the sun has ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "AI科技融入職能治療人文關懷義守大學學生創意作品勇奪最佳人氣獎 - 波新聞",
-      "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=119911",
-      "source": "www.bo6s.com.tw",
-      "published_at": "2026-12-14T02:36:18+00:00",
-      "summary": "... 學習與實務應用的可能性。學生能以AI作為創意媒介，將職能治療的專業理念轉化為具有感染力的作品，正是跨域學習、創新思考與專業實踐的具體展現。 本次AI ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Set aside 'red·green' this Christmas···'This color' is taking over social media - 경향신문",
-      "url": "https://www.khan.co.kr/en/article/202612141105027",
-      "source": "www.khan.co.kr",
-      "published_at": "2026-12-14T02:25:35+00:00",
-      "summary": "For years, red and green were the colors of Christmas. This year, things look quite different. On social media outside Korea, posts showing homes ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "COUPLE COLOR pairings Which pair would you wear together? Save to remember #outfit #styling",
-      "url": "https://www.youtube.com/watch?v=095LqDu5Z2I",
-      "source": "www.youtube.com",
-      "published_at": "2026-12-14T02:11:51+00:00",
-      "summary": "COUPLE COLOR pairings Which pair would you wear together? Save to ... Comments. 9. Thank you...Love this colors matching.❤❤. 12:51 · Go to ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "New Color Mix Challenge! Rumi Find the Right Color - YouTube",
-      "url": "https://www.youtube.com/watch?v=VIcAiys8PQI",
-      "source": "www.youtube.com",
-      "published_at": "2026-12-14T01:56:34+00:00",
-      "summary": "New Color Mix Challenge! Rumi Find the Right Color. @AiRestoration54 565 likes 31K views 12h ago. more. Subscribe ..."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "Gardening: Amaryllis bulbs bring bright blooms to holiday season - The Spokesman-Review",
-      "url": "https://www.spokesman.com/stories/2026/dec/13/gardening-amaryllis-bulbs-bring-bright-blooms-to-h/",
-      "source": "www.spokesman.com",
-      "published_at": "2026-12-14T01:06:31+00:00",
-      "summary": "If you want bold holiday color in the house over the holidays, plant an amaryllis bulb."
-    },
-    {
-      "category": "color",
-      "feed_title": "Google 快訊 - color",
-      "title": "GODZILLA MINUS ONE PLUS ZERO MINUS COLOR = Godzilla Popcorn Bucket VS Godzilla Model",
-      "url": "https://youtu.be/fJcsTarcCpg?si=_cFNZjStA1g49YG7&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgVicmlkETEya3BwYTYzNlZXc2JOMXRGc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH_7lPlEZTTy2ZpLEJXCNQjvsAebtRxf4Z0Ga_iICNm-YsuGvltBdGt7diIDd_aem_7ref3EEQAupdA2uXJMa2fw",
-      "source": "youtu.be",
-      "published_at": "2026-12-14T00:54:48+00:00",
-      "summary": "GODZILLA MINUS ONE PLUS ZERO MINUS COLOR = Godzilla Popcorn Bucket VS Godzilla Model ! @EdnMike 3 likes 12 views 1h ago. more. Subscribe ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "江南大学运用AI学伴赋能学生个性化成长—— 学生个个都有专属学习路径 - 江南大学新闻网",
-      "url": "https://news.jiangnan.edu.cn/info/1081/112117.htm",
-      "source": "news.jiangnan.edu.cn",
-      "published_at": "2026-12-14T00:14:56+00:00",
-      "summary": "... 学习能力、知识基础、兴趣方向各不相同，如何开展个性化培养？在江南大学未来学习中心，AI学伴正给出新答案。 打开学习系统，人文学院人工智能教育专业2026 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "學校設置AI教室培育科創人才 - 澳門日報",
-      "url": "https://www.macaodaily.com/content/202612/14/c633609.html",
-      "source": "www.macaodaily.com",
-      "published_at": "2026-12-13T23:34:31+00:00",
-      "summary": "... AI的主動權。 聖羅撒英文中學今年五月啟用人工智能實驗教室，透過專業硬件與彈性空間，把理論知識結合動手實作，為學生打造嶄新的科技學習場域。資訊科技科 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "吳統雄觀點：政治人物必須向科學家學習的4件事 川習4會觀察 - 風傳媒",
-      "url": "https://www.storm.mg/article/11190468",
-      "source": "www.storm.mg",
-      "published_at": "2026-12-13T23:01:26+00:00",
-      "summary": "在臺灣創建America-China Mainland-Taiwan, ROC 「ACT美陸臺AI 中心」，同時拱川普擔任中心主席。川普如果知道這個選項，一定將他在卸任前所有的權力與資源全部 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "洛杉磯文教中心AI手機操作課程近40位僑胞體驗科技應用",
-      "url": "https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?site=7918848b-68b9-4e3c-8a37-1ce2dd5b65db&nodeid=7901&pid=94360956",
-      "source": "www.ocac.gov.tw",
-      "published_at": "2026-12-13T21:55:16+00:00",
-      "summary": "洛杉磯文教中心攜手AI教育基金會舉辦講座，助僑胞學習AI日常應用。 更新日期：2026/12/14 回上一頁."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "洛杉磯文教中心AI手機操作課程近40位僑胞體驗科技應用 - 中華民國僑務委員會",
-      "url": "https://www.ocac.gov.tw/OCAC/Pages/Detail.aspx?nodeid=345&pid=94360956",
-      "source": "www.ocac.gov.tw",
-      "published_at": "2026-12-13T21:42:43+00:00",
-      "summary": "羅省中華會館主席聶澤英(左二)感謝僑委會及AI教育基金會攜手於華埠舉辦AI手機應用課程。 ... 洛杉磯文教中心攜手AI教育基金會舉辦講座，助僑胞學習AI日常應用。 為 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "世華大洛感恩餐會凝聚女性力量AI課程助會員掌握科技新趨勢 - 僑新聞OCAC NEWS",
-      "url": "https://ocacnews.net/article/434910",
-      "source": "ocacnews.net",
-      "published_at": "2026-12-13T20:52:34+00:00",
-      "summary": "世界華人工商婦女企管協會（世華）大洛杉磯分會舉辦年度感恩餐會，回顧年度會務成果，同時也接軌學習科技、AI應用。 駐洛杉磯辦事處副處長 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "世華大洛感恩餐會凝聚女性力量AI課程助會員掌握科技新趨勢 - 中華民國僑務委員會",
-      "url": "https://www.ocac.gov.tw/OCAC/Pages/Detail.aspx?nodeid=345&pid=94359226",
-      "source": "www.ocac.gov.tw",
-      "published_at": "2026-12-13T20:40:19+00:00",
-      "summary": "她表示，分會過去一年積極推動AI學習、專業講座、商務交流、公益關懷、文化推廣及國際交流，提升會員專業能力，拓展跨領域合作平台，也感謝理監事及會員姊妹共同 ..."
-    },
-    {
-      "category": "ai-effects",
-      "feed_title": "Google 快訊 - AI學習",
-      "title": "一針一線縫出親子情！新北8年推850門新住民課程伴6.5萬人次成長共融 - 知新聞",
-      "url": "https://www.knews.com.tw/news/F42719FF300EA88812C8799FFC6AF9F5",
-      "source": "www.knews.com.tw",
-      "published_at": "2026-12-13T20:10:40+00:00",
-      "summary": "新北市教育局表示，從2018年起陸續設立7所新住民學習中心，開設7大類、逾850門課程，累計吸引6萬5000人次參與，內容涵蓋親子拼布、環保手作及AI語文播報等，結合 ..."
-    },
-    {
-      "category": "color-psychology-en",
-      "feed_title": "Google Alert - color psychology",
-      "title": "What if blue changed how you see the world? Psychologists explain the real power of color",
-      "url": "https://www.youtube.com/shorts/NQ4hdwM-2FI",
-      "source": "www.youtube.com",
-      "published_at": "2026-12-13T14:49:47+00:00",
-      "summary": "El color azul, considerado el favorito de millones de personas en todo el mundo, podría tener un impacto más profundo de lo que imaginamos."
+      "title": "AI時代工作大洗牌！財星500大企業搶找跨領域人才 - 科技島",
+      "url": "https://www.technice.com.tw/work-place/333539/",
+      "source": "www.technice.com.tw",
+      "published_at": "2026-12-15T08:27:51+00:00",
+      "summary": "AI工具不是給了就會用！改變工作習慣才是最大挑戰. Shah表示，讓員工改變工作方式，其實和學習新科技一樣困難。Guild目前約有 ..."
     },
     {
       "category": "color-psychology",
       "feed_title": "Google 快訊 - 色彩心理",
-      "title": "蒂芙尼蓝为什么成为标志性颜色？3个维度拆解百年色彩帝国+FAQ - 新浪财经",
-      "url": "https://cj.sina.cn/articles/view/7879996107/1d5af32cb06801lq6w?froms=ggmp",
-      "source": "cj.sina.cn",
-      "published_at": "2026-12-13T11:47:18+00:00",
-      "summary": "更关键的是，Pantone为它打造了专属色号——不是湖水绿，也不是普通知更鸟蛋蓝，而是一种温润的蓝绿调，蓝色代表永恒与信任，这正是色彩心理学上奢侈品牌最想占位 ..."
-    },
-    {
-      "category": "color-psychology-en",
-      "feed_title": "Google Alert - color psychology",
-      "title": "【歌ってみた】color of drops/40mP#cover #ボカロ #shorts - YouTube",
-      "url": "https://www.youtube.com/watch?v=iz0pxEp6dV0",
-      "source": "www.youtube.com",
-      "published_at": "2026-12-13T11:37:46+00:00",
-      "summary": "【GAME SIZE】ダンサーインザバニー (Dancer in the Bunny) / Wonderlands×Showtime × KAITO [Color Coded Lyrics] ... Go to channel Psychology with Dr. Ana ..."
+      "title": "令和８年度魅力アップセミナーを開催します - 弘前市",
+      "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/miryokuupseminar.html",
+      "source": "www.city.hirosaki.aomori.jp",
+      "published_at": "2026-12-15T04:51:15+00:00",
+      "summary": "カラーボトルを使用し、色彩心理（TCカラーセラピー）を入り口に、言語化が難しい感情や潜在的な魅力を整理し、自信を持った自己表現へとつなげます。 自身 ..."
     },
     {
       "category": "color-psychology",
       "feed_title": "Google 快訊 - 色彩心理",
-      "title": "iOS付费功能逆向实录：硬编码色值与认知护城河 - CSDN",
-      "url": "https://www.csdn.net/detail/weixin_29191669/228453",
-      "source": "www.csdn.net",
-      "published_at": "2026-12-12T20:18:45+00:00",
-      "summary": "... 色彩心理学解读”小卡片。它不涉及图像处理算法，没有网络请求加密，连本地数据库都懒得建，所有颜色数据就硬编码在ViewController 里。可就是这样一个连“App ..."
+      "title": "『今日のわたしに必要な色 やさしい絶景とことば』 - PR TIMES",
+      "url": "https://prtimes.jp/a/?c=24732&r=682&f=d24732-682-b45315c444b927e5ee078344d1914b4c.pdf",
+      "source": "prtimes.jp",
+      "published_at": "2026-12-15T03:57:43+00:00",
+      "summary": "なぜ「色彩心理学×絶景写真×名言」なのか？ 色の心理的なイメージを、知識として知るだけでなく、五感で感じてほしい。そんな思いから、色."
+    },
+    {
+      "category": "color-psychology",
+      "feed_title": "Google 快訊 - 色彩心理",
+      "title": "頑張りすぎて少し疲れた心に。色×絶景×ことばがそっと寄り添う世界で一番やさしい写真集『今日 ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000682.000024732.html",
+      "source": "prtimes.jp",
+      "published_at": "2026-12-15T03:55:21+00:00",
+      "summary": "色彩心理学では、色から受ける印象と人間の心理の関係が研究されており、色は自分でも気づいていない気持ちを見つめるきっかけになります。例えば、緑色に惹か ..."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "White vs. Colored Lights: The Psychology of Christmas Lights - Parade",
+      "url": "https://parade.com/living/traits-of-people-who-prefer-white-christmas-lights-according-to-color-psychologist",
+      "source": "parade.com",
+      "published_at": "2026-12-14T19:06:46+00:00",
+      "summary": "Color Psychologist Says If You Prefer White Christmas Lights Over Colored, You Likely Have These 3 Traits. Plus, why the white vs. colored Christmas ..."
+    },
+    {
+      "category": "color-psychology",
+      "feed_title": "Google 快訊 - 色彩心理",
+      "title": "12/15（火）ゲストは、セレクトカラーズ 郷原 理恵（ごうはら りえ）さん - エフエム鹿児島",
+      "url": "https://www.myufm.jp/program/yumichannel/12-15%EF%BC%88%E7%81%AB%EF%BC%89%E3%82%B2%E3%82%B9%E3%83%88%E3%81%AF%E3%80%81%E3%82%BB%E3%83%AC%E3%82%AF%E3%83%88%E3%82%AB%E3%83%A9%E3%83%BC%E3%82%BA-%E9%83%B7%E5%8E%9F-%E7%90%86%E6%81%B5%EF%BC%88/",
+      "source": "www.myufm.jp",
+      "published_at": "2026-12-14T14:04:02+00:00",
+      "summary": "鹿屋市の小中学校で不登校支援に携わりながら、県内で唯一学べる臨床色彩心理療法キュービックの色彩心理カウンセラーとしても活動。色で心に寄り添う、郷原 ..."
+    },
+    {
+      "category": "color-psychology",
+      "feed_title": "Google 快訊 - 色彩心理",
+      "title": "“蓝色食物减肥法”真能抑制食欲吗？真相来了→ - 重庆日报",
+      "url": "https://www.cqrb.cn/news/28/2026-12-14/2844685.html",
+      "source": "www.cqrb.cn",
+      "published_at": "2026-12-14T09:21:54+00:00",
+      "summary": "“所谓蓝色食物减肥法，是一种基于色彩心理学的饮食干预假说。”陆军军医大学西南医院营养科主任袁侨英称，蓝色在自然界中极少出现在可食用食物中，人类可能对 ..."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "Baby Pink Background - ftp.wtvq.com",
+      "url": "https://ftp.wtvq.com/assets/images/RPoSm0Dyz5gB/Baby_Pink_Background",
+      "source": "ftp.wtvq.com",
+      "published_at": "2026-12-14T05:57:11+00:00",
+      "summary": "The Psychological and Emotional Effects of Baby Pink. Backgrounds. Color psychology plays a significant role in how audiences perceive visual content."
+    },
+    {
+      "category": "color-psychology-en",
+      "feed_title": "Google Alert - color psychology",
+      "title": "Cute Pink - ftp.wtvq.com",
+      "url": "https://ftp.wtvq.com/content/uploads/kLlpvpJGGU9Q/Cute_Pink",
+      "source": "ftp.wtvq.com",
+      "published_at": "2026-12-14T04:59:41+00:00",
+      "summary": "Beyond color psychology, cute pink taps into cultural narratives of innocence, kindness, and gentle strength. Itâ€™s a color that feels safe and ..."
     }
   ]
 }
